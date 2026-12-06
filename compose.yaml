@@ -1,6 +1,6 @@
 services:
   minecraft:
-    image: itzg/minecraft-server:java25
+    image: itzg/minecraft-server:2026.11.1-java25
     container_name: minecraft
     restart: unless-stopped
     tty: true
@@ -11,13 +11,13 @@ services:
       EULA: "TRUE"
       # Versions and server-side mods come from the pack (built by CI).
       TYPE: MODRINTH
-      MODRINTH_MODPACK: https://github.com/aria-amini/minecraft-server/releases/download/latest/Arias-Server.mrpack
-      MEMORY: 8G
+      MODRINTH_MODPACK: https://github.com/aria-amini/minecraft-server/releases/download/latest/clubhouse-discord-minecraft.mrpack
+      MEMORY: 6G # testing VM: ~10 GB free alongside other services
       JVM_XX_OPTS: -XX:+UseZGC
       MOTD: Aria's Server
       DIFFICULTY: hard
-      VIEW_DISTANCE: 12
-      SIMULATION_DISTANCE: 8
+      VIEW_DISTANCE: 10
+      SIMULATION_DISTANCE: 6
       SEED: ${SEED:-}
       ONLINE_MODE: "TRUE"
       ENABLE_WHITELIST: "TRUE"
@@ -29,14 +29,14 @@ services:
       - world:/data # Docker volume: faster than a Windows folder
 
   playit:
-    image: ghcr.io/playit-cloud/playit-agent:0.17
+    image: ghcr.io/playit-cloud/playit-agent:2.1.0
     restart: unless-stopped
     network_mode: service:minecraft # tunnel target is 127.0.0.1:25565
     environment:
       SECRET_KEY: ${PLAYIT_SECRET_KEY}
 
   backup:
-    image: itzg/mc-backup
+    image: itzg/mc-backup:2026.12.0
     restart: unless-stopped
     environment:
       RCON_HOST: minecraft

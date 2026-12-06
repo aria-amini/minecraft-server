@@ -1,0 +1,146 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:block_column",
+      "allowed_placement": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:air"
+      },
+      "direction": "down",
+      "layers": [
+        {
+          "height": {
+            "type": "minecraft:weighted_list",
+            "distribution": [
+              {
+                "data": {
+                  "type": "minecraft:uniform",
+                  "max_inclusive": 9,
+                  "min_inclusive": 0
+                },
+                "weight": 2
+              },
+              {
+                "data": {
+                  "type": "minecraft:uniform",
+                  "max_inclusive": 2,
+                  "min_inclusive": 0
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "type": "minecraft:uniform",
+                  "max_inclusive": 4,
+                  "min_inclusive": 0
+                },
+                "weight": 10
+              }
+            ]
+          },
+          "provider": {
+            "type": "minecraft:weighted",
+            "entries": [
+              {
+                "data": {
+                  "id": "minecraft:cobweb"
+                },
+                "weight": 4
+              },
+              {
+                "data": {
+                  "id": "minecraft:cave_vines_plant",
+                  "properties": {
+                    "berries": "true"
+                  }
+                },
+                "weight": 0
+              }
+            ]
+          }
+        },
+        {
+          "height": 1,
+          "provider": {
+            "type": "minecraft:randomized_int",
+            "property": "age",
+            "source": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:cobweb"
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:white_wool",
+                    "properties": {
+                      "hanging": "true"
+                    }
+                  },
+                  "weight": 2
+                }
+              ]
+            },
+            "values": {
+              "type": "minecraft:uniform",
+              "max_inclusive": 25,
+              "min_inclusive": 23
+            }
+          }
+        }
+      ],
+      "prioritize_tip": true
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 40
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 4,
+          "min": -4,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 5,
+          "min": -5,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 4,
+          "min": -4,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:environment_scan",
+        "allowed_search_condition": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:air"
+        },
+        "direction_of_search": "up",
+        "max_steps": 12,
+        "target_condition": {
+          "type": "minecraft:has_sturdy_face",
+          "direction": "down"
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    ]
+  }
+}

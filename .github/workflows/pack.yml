@@ -1,7 +1,8 @@
 name: pack
 
-# Every push to main rebuilds the downloads in the "latest" release.
-# The server and new friends always install from there.
+# Every push to main rebuilds the downloads in the "latest" release, and
+# records them in a release named after pack/pack.toml's version.
+# The server and new friends always install from "latest".
 
 on:
   push:
@@ -11,18 +12,56 @@ on:
 permissions:
   contents: write
 
+# packwiz-installer-bootstrap has had no release since v0.0.3.
+env:
+  BOOTSTRAP_URL: https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
+
 jobs:
   pack:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-go@v7
         with:
-          go-version: stable
-      - run: go install github.com/packwiz/packwiz@latest
+          fetch-depth: 0
+      # Installs the exact tool versions pinned in mise.toml.
+      - uses: jdx/mise-action@v5
 
-      - name: Check pack/index.toml is up to date
-        run: cd pack && packwiz refresh && git diff --exit-code
+      # The jar in pack/mods is built from still-life/; compare entries and
+      # CRCs rather than bytes, since deflate output varies across zlib builds.
+      - name: Check the Still Life jar matches its source
+        run: |
+          committed=$(mktemp)
+          cp pack/mods/still-life-26.3-port.jar "$committed"
+          mise run still-life:build
+          diff <(unzip -v "$committed" | awk 'NR>3 {print $7, $8}') \
+               <(unzip -v pack/mods/still-life-26.3-port.jar | awk 'NR>3 {print $7, $8}') ||
+            { echo "::error::Run 'mise run still-life:build' and commit the jar"; exit 1; }
+
+      - name: Check pack/ is refreshed
+        run: mise run pack:refresh && git diff --exit-code
+
+      - name: Check the pack version was bumped
+        if: github.event_name == 'pull_request'
+        run: |
+          base=origin/${{ github.base_ref }}
+          if ! git diff --quiet "$base" -- pack/; then
+            old=$(git show "$base:pack/pack.toml" | yq -p toml '.version')
+            new=$(yq -p toml '.version' pack/pack.toml)
+            if [ "$old" = "$new" ]; then
+              echo "::error file=pack/pack.toml::pack/ changed; bump version (still $old)"
+              exit 1
+            fi
+          fi
+
+      # On a PR, the Prism zip installs from the PR branch instead of main,
+      # so testing it is the same as what friends get after merge.
+      - name: Point the Prism zip at the PR branch
+        if: github.event_name == 'pull_request'
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          sed -i "s|/main/pack/pack.toml|/$HEAD_REF/pack/pack.toml|; s|^name=.*|name=Clubhouse Server (Aria, test: $HEAD_REF)|" client/instance.cfg
+          grep -E '^(name|PreLaunchCommand)=' client/instance.cfg
 
       - name: Build downloads
         run: |
@@ -36,16 +75,34 @@ jobs:
           ]}
           EOF
           mkdir -p dist client/minecraft
-          curl -fsSLo client/minecraft/packwiz-installer-bootstrap.jar \
-            https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
-          (cd client && zip -r ../dist/Arias-Server-prism.zip .)
-          (cd pack && packwiz modrinth export --output ../dist/Arias-Server.mrpack)
+          curl -fsSLo client/minecraft/packwiz-installer-bootstrap.jar "$BOOTSTRAP_URL"
+          (cd client && zip -r ../dist/clubhouse-discord-minecraft.zip .)
+          (cd pack && packwiz modrinth export --output ../dist/clubhouse-discord-minecraft.mrpack)
 
-      - name: Publish to the "latest" release
+      # Unzipped, so testers download each file as-is from the run page.
+      - uses: actions/upload-artifact@v7
+        with:
+          path: dist/clubhouse-discord-minecraft.zip
+          archive: false
+      - uses: actions/upload-artifact@v7
+        with:
+          path: dist/clubhouse-discord-minecraft.mrpack
+          archive: false
+
+      - name: Publish releases
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          tag=v$(yq -p toml '.version' pack/pack.toml)
+          mc=$(yq -p toml '.versions.minecraft' pack/pack.toml)
+          gh release view "$tag" >/dev/null 2>&1 ||
+            gh release create "$tag" --title "$tag (Minecraft $mc)" --generate-notes --latest=false
+          gh release upload "$tag" dist/* --clobber
           gh release view latest >/dev/null 2>&1 ||
             gh release create latest --title Latest --notes "Always the current pack."
           gh release upload latest dist/* --clobber
+          # Drop files a rename left behind, so "latest" holds only current ones.
+          for asset in $(gh release view latest --json assets --jq '.assets[].name'); do
+            [ -e "dist/$asset" ] || gh release delete-asset latest "$asset" --yes
+          done

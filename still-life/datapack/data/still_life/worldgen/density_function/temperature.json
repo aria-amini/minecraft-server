@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "add",
+    "left": {
+      "type": "mul",
+      "left": {
+        "type": "noise",
+        "noise": "minecraft:temperature",
+        "xz_scale": 1.1,
+        "y_scale": 0
+      },
+      "right": 0.2
+    },
+    "right": {
+      "type": "add",
+      "left": {
+        "type": "mul",
+        "left": {
+          "type": "abs",
+          "input": {
+            "type": "add",
+            "left": {
+              "type": "minecraft:gradient",
+              "axis": "z",
+              "tiling": "clamp_to_edge",
+              "from_coordinate": -1000000,
+              "to_coordinate": 1000000,
+              "from_value": -1000000.0,
+              "to_value": 1000000.0
+            },
+            "right": {
+              "type": "mul",
+              "left": {
+                "type": "add",
+                "left": {
+                  "type": "mul",
+                  "left": {
+                    "type": "noise",
+                    "noise": "minecraft:temperature",
+                    "xz_scale": 0,
+                    "y_scale": 0
+                  },
+                  "right": 0.25
+                },
+                "right": -0.5
+              },
+              "right": 43000.0
+            }
+          }
+        },
+        "right": -5e-05
+      },
+      "right": 1
+    }
+  }
+}

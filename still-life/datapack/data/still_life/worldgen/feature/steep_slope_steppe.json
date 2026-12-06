@@ -1,0 +1,155 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:disk",
+      "half_height": 2,
+      "radius": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 4,
+        "min_inclusive": 2
+      },
+      "state_provider": {
+        "type": "minecraft:rule_based",
+        "fallback": {
+          "id": "minecraft:coarse_dirt"
+        },
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:grass_block",
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:coarse_dirt"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:sand",
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:packed_mud"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:red_sand",
+              "offset": [
+                0,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:packed_mud"
+            }
+          }
+        ]
+      },
+      "target": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:sand",
+          "minecraft:red_sand",
+          "minecraft:dirt",
+          "minecraft:gravel",
+          "minecraft:light_gray_concrete",
+          "minecraft:grass_block"
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 50
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:air"
+              ],
+              "offset": [
+                0,
+                -5,
+                3
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:air"
+              ],
+              "offset": [
+                0,
+                -5,
+                -3
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:air"
+              ],
+              "offset": [
+                3,
+                -5,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:air"
+              ],
+              "offset": [
+                -3,
+                -5,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "still_life:pf_foliage/trees/snowy/spruce",
+  "features": [
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/trees/snowy/spruce"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/trees/snowy/spruce_large_noise"
+    },
+    {
+      "chance": 0.15,
+      "feature": "still_life:pf_foliage/trees/snowy/spruce_large"
+    },
+    {
+      "chance": 0.1,
+      "feature": "still_life:pf_foliage/trees/snowy/spruce_dead"
+    },
+    {
+      "chance": 0.3,
+      "feature": "still_life:pf_foliage/bushes/snowy_bush"
+    },
+    {
+      "chance": 0.4,
+      "feature": "still_life:pf_foliage/bushes/snowy_bush_small"
+    }
+  ]
+}

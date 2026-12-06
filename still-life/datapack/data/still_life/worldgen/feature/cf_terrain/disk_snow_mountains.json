@@ -1,0 +1,97 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:disk",
+      "half_height": 2,
+      "radius": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 7,
+        "min_inclusive": 3
+      },
+      "state_provider": {
+        "type": "minecraft:rule_based",
+        "fallback": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "minecraft:coarse_dirt"
+              },
+              "weight": 0
+            },
+            {
+              "data": {
+                "id": "minecraft:snow_block"
+              },
+              "weight": 100
+            },
+            {
+              "data": {
+                "id": "minecraft:powder_snow"
+              },
+              "weight": 10
+            }
+          ]
+        },
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:stone"
+            }
+          }
+        ]
+      },
+      "target": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:cobblestone",
+          "minecraft:packed_mud",
+          "minecraft:rooted_dirt",
+          "minecraft:coarse_dirt",
+          "minecraft:moss_block",
+          "minecraft:gravel",
+          "minecraft:dirt",
+          "minecraft:grass_block"
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 6,
+          "min": -6,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 6,
+          "min": -6,
+          "plateau": 0
+        }
+      }
+    ]
+  }
+}

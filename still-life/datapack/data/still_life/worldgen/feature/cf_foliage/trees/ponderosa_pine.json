@@ -1,0 +1,517 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:random_selector",
+        "features": [],
+        "default": {
+          "feature": {
+            "type": "minecraft:tree",
+            "decorators": [
+              {
+                "type": "minecraft:alter_ground",
+                "provider": {
+                  "type": "minecraft:weighted",
+                  "entries": [
+                    {
+                      "data": {
+                        "id": "minecraft:rooted_dirt"
+                      },
+                      "weight": 5
+                    },
+                    {
+                      "data": {
+                        "id": "minecraft:coarse_dirt"
+                      },
+                      "weight": 2
+                    },
+                    {
+                      "data": {
+                        "id": "minecraft:grass_block"
+                      },
+                      "weight": 4
+                    }
+                  ]
+                }
+              }
+            ],
+            "foliage_placer": {
+              "type": "minecraft:mega_pine_foliage_placer",
+              "crown_height": 3,
+              "offset": 3,
+              "radius": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 3,
+                "min_inclusive": 2
+              }
+            },
+            "foliage_provider": {
+              "id": "minecraft:acacia_leaves",
+              "properties": {
+                "distance": "7",
+                "persistent": "false",
+                "waterlogged": "false"
+              }
+            },
+            "ignore_vines": false,
+            "minimum_size": {
+              "type": "minecraft:two_layers_feature_size",
+              "limit": 1,
+              "lower_size": 0,
+              "min_clipped_height": 0,
+              "upper_size": 0
+            },
+            "trunk_placer": {
+              "type": "minecraft:bending_trunk_placer",
+              "base_height": 9,
+              "bend_length": 1,
+              "height_rand_a": 7,
+              "height_rand_b": 7,
+              "min_height_for_leaves": 100
+            },
+            "trunk_provider": {
+              "id": "minecraft:stripped_spruce_log",
+              "properties": {
+                "axis": "y"
+              }
+            },
+            "below_trunk_provider": {
+              "type": "minecraft:rule_based",
+              "rules": [
+                {
+                  "if_true": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:cannot_replace_below_tree_trunk"
+                    }
+                  },
+                  "then": {
+                    "id": "minecraft:rooted_dirt"
+                  }
+                }
+              ]
+            }
+          },
+          "placement": [
+            {
+              "type": "minecraft:count",
+              "count": 1
+            },
+            {
+              "type": "minecraft:offset",
+              "x": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "y": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "z": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              }
+            },
+            {
+              "type": "minecraft:count",
+              "count": 4
+            }
+          ]
+        }
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "minecraft:random_selector",
+        "features": [],
+        "default": {
+          "feature": {
+            "type": "minecraft:tree",
+            "decorators": [
+              {
+                "type": "minecraft:alter_ground",
+                "provider": {
+                  "type": "minecraft:weighted",
+                  "entries": [
+                    {
+                      "data": {
+                        "id": "minecraft:rooted_dirt"
+                      },
+                      "weight": 5
+                    },
+                    {
+                      "data": {
+                        "id": "minecraft:coarse_dirt"
+                      },
+                      "weight": 2
+                    },
+                    {
+                      "data": {
+                        "id": "minecraft:grass_block"
+                      },
+                      "weight": 4
+                    }
+                  ]
+                }
+              }
+            ],
+            "foliage_placer": {
+              "type": "minecraft:mega_pine_foliage_placer",
+              "crown_height": 3,
+              "offset": 3,
+              "radius": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 3,
+                "min_inclusive": 2
+              }
+            },
+            "foliage_provider": {
+              "id": "minecraft:acacia_leaves",
+              "properties": {
+                "distance": "7",
+                "persistent": "false",
+                "waterlogged": "false"
+              }
+            },
+            "ignore_vines": false,
+            "minimum_size": {
+              "type": "minecraft:two_layers_feature_size",
+              "limit": 1,
+              "lower_size": 0,
+              "min_clipped_height": 0,
+              "upper_size": 0
+            },
+            "trunk_placer": {
+              "type": "minecraft:bending_trunk_placer",
+              "base_height": 7,
+              "bend_length": 1,
+              "height_rand_a": 6,
+              "height_rand_b": 6,
+              "min_height_for_leaves": 100
+            },
+            "trunk_provider": {
+              "id": "minecraft:stripped_spruce_log",
+              "properties": {
+                "axis": "y"
+              }
+            },
+            "below_trunk_provider": {
+              "type": "minecraft:rule_based",
+              "rules": [
+                {
+                  "if_true": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:cannot_replace_below_tree_trunk"
+                    }
+                  },
+                  "then": {
+                    "id": "minecraft:rooted_dirt"
+                  }
+                }
+              ]
+            }
+          },
+          "placement": [
+            {
+              "type": "minecraft:count",
+              "count": 1
+            },
+            {
+              "type": "minecraft:offset",
+              "x": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "y": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "z": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              }
+            },
+            {
+              "type": "minecraft:count",
+              "count": 4
+            }
+          ]
+        }
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "minecraft:random_selector",
+        "features": [],
+        "default": {
+          "feature": {
+            "type": "minecraft:tree",
+            "decorators": [
+              {
+                "type": "minecraft:alter_ground",
+                "provider": {
+                  "type": "minecraft:weighted",
+                  "entries": [
+                    {
+                      "data": {
+                        "id": "minecraft:rooted_dirt"
+                      },
+                      "weight": 5
+                    },
+                    {
+                      "data": {
+                        "id": "minecraft:coarse_dirt"
+                      },
+                      "weight": 2
+                    },
+                    {
+                      "data": {
+                        "id": "minecraft:grass_block"
+                      },
+                      "weight": 4
+                    }
+                  ]
+                }
+              }
+            ],
+            "foliage_placer": {
+              "type": "minecraft:mega_pine_foliage_placer",
+              "crown_height": 3,
+              "offset": 3,
+              "radius": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 3,
+                "min_inclusive": 2
+              }
+            },
+            "foliage_provider": {
+              "id": "minecraft:acacia_leaves",
+              "properties": {
+                "distance": "7",
+                "persistent": "false",
+                "waterlogged": "false"
+              }
+            },
+            "ignore_vines": false,
+            "minimum_size": {
+              "type": "minecraft:two_layers_feature_size",
+              "limit": 1,
+              "lower_size": 0,
+              "min_clipped_height": 0,
+              "upper_size": 0
+            },
+            "trunk_placer": {
+              "type": "minecraft:bending_trunk_placer",
+              "base_height": 6,
+              "bend_length": 1,
+              "height_rand_a": 5,
+              "height_rand_b": 5,
+              "min_height_for_leaves": 100
+            },
+            "trunk_provider": {
+              "id": "minecraft:stripped_spruce_log",
+              "properties": {
+                "axis": "y"
+              }
+            },
+            "below_trunk_provider": {
+              "type": "minecraft:rule_based",
+              "rules": [
+                {
+                  "if_true": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:cannot_replace_below_tree_trunk"
+                    }
+                  },
+                  "then": {
+                    "id": "minecraft:rooted_dirt"
+                  }
+                }
+              ]
+            }
+          },
+          "placement": [
+            {
+              "type": "minecraft:count",
+              "count": 1
+            },
+            {
+              "type": "minecraft:offset",
+              "x": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "y": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "z": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              }
+            },
+            {
+              "type": "minecraft:count",
+              "count": 4
+            }
+          ]
+        }
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "minecraft:random_selector",
+        "features": [],
+        "default": {
+          "feature": {
+            "type": "minecraft:tree",
+            "decorators": [
+              {
+                "type": "minecraft:alter_ground",
+                "provider": {
+                  "type": "minecraft:weighted",
+                  "entries": [
+                    {
+                      "data": {
+                        "id": "minecraft:rooted_dirt"
+                      },
+                      "weight": 5
+                    },
+                    {
+                      "data": {
+                        "id": "minecraft:coarse_dirt"
+                      },
+                      "weight": 2
+                    },
+                    {
+                      "data": {
+                        "id": "minecraft:grass_block"
+                      },
+                      "weight": 4
+                    }
+                  ]
+                }
+              }
+            ],
+            "foliage_placer": {
+              "type": "minecraft:mega_pine_foliage_placer",
+              "crown_height": 3,
+              "offset": 3,
+              "radius": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 3,
+                "min_inclusive": 2
+              }
+            },
+            "foliage_provider": {
+              "id": "minecraft:acacia_leaves",
+              "properties": {
+                "distance": "7",
+                "persistent": "false",
+                "waterlogged": "false"
+              }
+            },
+            "ignore_vines": false,
+            "minimum_size": {
+              "type": "minecraft:two_layers_feature_size",
+              "limit": 1,
+              "lower_size": 0,
+              "min_clipped_height": 0,
+              "upper_size": 0
+            },
+            "trunk_placer": {
+              "type": "minecraft:bending_trunk_placer",
+              "base_height": 5,
+              "bend_length": 1,
+              "height_rand_a": 3,
+              "height_rand_b": 3,
+              "min_height_for_leaves": 100
+            },
+            "trunk_provider": {
+              "id": "minecraft:stripped_spruce_log",
+              "properties": {
+                "axis": "y"
+              }
+            },
+            "below_trunk_provider": {
+              "type": "minecraft:rule_based",
+              "rules": [
+                {
+                  "if_true": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:cannot_replace_below_tree_trunk"
+                    }
+                  },
+                  "then": {
+                    "id": "minecraft:rooted_dirt"
+                  }
+                }
+              ]
+            }
+          },
+          "placement": [
+            {
+              "type": "minecraft:count",
+              "count": 1
+            },
+            {
+              "type": "minecraft:offset",
+              "x": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "y": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "z": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              }
+            },
+            {
+              "type": "minecraft:count",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "placement": []
+    }
+  ]
+}

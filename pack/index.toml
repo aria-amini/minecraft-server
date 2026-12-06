@@ -2,32 +2,52 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/iris.properties"
-hash = "7966686d72372b327f9d0a3b217d293f0c414200112889a5259402cec3a62478"
+hash = "4cf8ba5183f767a0da59432e919378f187917cad07ab77539c592a9b0f527518"
 preserve = true
 
 [[files]]
-file = "mods/c2me-fabric.pw.toml"
-hash = "b48d44117c3a9a6f2328a6166981649bd0403068629ef3bb578f5afa9f1b643f"
+file = "mods/alternate-current.pw.toml"
+hash = "d3f2bc4d5d77f02ae3810f17429f1d2df1258ff415101c9e35650a57eacbc45d"
 metafile = true
 
 [[files]]
-file = "mods/distant-horizons-seedgen.pw.toml"
-hash = "a48b509516f597a86c93932e65af995e599ef45b9aa8ef71fa368697d7af068b"
+file = "mods/badoptimizations.pw.toml"
+hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "83605dc56161a8686aa18a75add65f97c7f2f8bb7132eedde0bb53eca0fc67c8"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "2d7010a930dfc1963611d271fecd79efb2171074ed3af75ad6c4d84225a1241f"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "edacd02397d1f2d1ab9a69e7acd366df5a74b15d8166373d7ad9a2437cdd18be"
 metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "d902ede757ff3187dc7a5f27bb16a3162813c9bde8e41c605db6903d3c844a0d"
+hash = "df5b2fefddb879a2bc73dd03c9e8d460f864ff9ab4a1a68c3fd0f88c21e98530"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "84d6a2b87db74408c8fd2fd15792bad981ffbab43e1ee96b79aabded2604141c"
 metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "21a57a49527bc75400997404c439579c3e2c64a66e28e9e6a6a5528579fc11b2"
+hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "2fff689788e2214c897176418515f2aa832e4ea93dcd09d7947aa1072318db48"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
 metafile = true
 
 [[files]]
@@ -36,51 +56,105 @@ hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
 metafile = true
 
 [[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
+metafile = true
+
+[[files]]
+file = "mods/genesis-world-previewer-pregenerator.pw.toml"
+hash = "e97a1cf066b58748c2a4266b97fd3d8a71a2e01a9ea672d31dbdcbb2595ce395"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "fcd0dedf8a47b5e5e298cb9e26fe8f9bb3be8ac892e7ad238f8f781c0faaf2bd"
+hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
 metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "8c4fe8cfa2eb63ba2df48772ce83ede8b07620f44482447bda564dbd317d51a0"
+hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
+metafile = true
+
+[[files]]
+file = "mods/krypton.pw.toml"
+hash = "d2270d83f52a100881039af3773e996e130f443d16686b1813d24c7d05df26f2"
 metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "a5ee497ec151dd6e6b946091e12e2c56362e5c772c4b8ea175b2e81277cc708d"
+hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
+metafile = true
+
+[[files]]
+file = "mods/lithosphere.pw.toml"
+hash = "3c1c320f3f64f85c3c7f9575bbbed68d2b5a74ba84437597ebc738da973687e3"
 metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "5a8c222f5bbfcf28e4a7c4a3b49443c9b0412125484057695122dd46590dd813"
+hash = "94ab6e5087d2611affab953f3e7d368dcb860e99d6bcd4d360f7876101683ecf"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "b02c935ed3d808fb6bc3a89acb8ebe261ed175b86b2542d88d8b2c19240fc2f8"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "aa73c5c61a2e26d7c8aeafca23504f4e34e9d34238fffe4613b6f314dfd35776"
 metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "8635a6f88d0f0e9487299a0da5507bb9f1685969a8b02772efdba6df3d9c0afa"
+hash = "d8933d8214355ceb7022346c2fd97e08b2669271c9f8d4bc095f93426ceef4f7"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "e0274d780169d81e54561b2c71ed188d6864f6bdf0d73c70ec351d925a9b2e18"
+hash = "e182c5dd92d27dc3e065f7601fda08c3b0b8688c635acb4b187ee9b14c951d8b"
 metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "43bdce478a1b421f2fe0718b2b5aea0624833340970c9621ff56ed00b0fc44c0"
+metafile = true
+
+[[files]]
+file = "mods/still-life-26.3-port.jar"
+hash = "2dcda7e48a23e4e1edc7604bb63cb5b69c04ee692b84bc85d08c436cc16a60b4"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
-hash = "1ea71bf296017d1deedb9d46f40859ef0a4a453c885c52c5d0084cf7084fe0d5"
+hash = "e1b2e809498088f7921d7d92a730ece3c10073fbd0d439d1818d4d9aec4c864a"
 metafile = true
 
 [[files]]
-file = "mods/tectonic.pw.toml"
-hash = "70e40513d7eba0e7ad0897bdadc9b203febfb3b43662342bf5ca06e2c8be3c74"
+file = "mods/turbo-for-distant-horizons.pw.toml"
+hash = "975c714c538f87ed522b887453c48c855e3f2a84b292dfbd2f13637ead6982a4"
 metafile = true
 
 [[files]]
-file = "mods/terralith.pw.toml"
-hash = "b1083983d7ac86c52c1bb1da749f132460c4ee9a8875e76c5244037fc1e0de73"
-metafile = true
+file = "options.txt"
+hash = "b9b1d12dd9cea4bc031dae43762fc0f2320b9fd2185efc2ef021d925eab21ad5"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "41e40fdc04c9da401903db581dcbccd0b1fb5f623506f57a4c6377119a15530d"
+hash = "dfd7c3870ec55ff4d4601e6ef6e88f8d2c1937ecfcb94be09d236a4172fc5d4b"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon.pw.toml"
+hash = "78ce820679c2877b172c0c2ecdf0b89bdef5e4c784e070c0df9773e19ecbdf95"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas.pw.toml"
+hash = "442c9afb119e08f422c998ff06c23678bccccdc32f214c8eca520fe3dc9cce92"
 metafile = true

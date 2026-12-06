@@ -1,0 +1,182 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:geode",
+      "blocks": {
+        "alternate_inner_layer_provider": {
+          "id": "minecraft:packed_ice"
+        },
+        "cannot_replace": "#still_life:monolith_cannot_replace",
+        "filling_provider": {
+          "id": "minecraft:obsidian"
+        },
+        "inner_layer_provider": {
+          "id": "minecraft:obsidian"
+        },
+        "inner_placements": [
+          {
+            "id": "minecraft:obsidian"
+          }
+        ],
+        "invalid_blocks": "#still_life:monolith_invalid_blocks",
+        "middle_layer_provider": {
+          "id": "minecraft:obsidian"
+        },
+        "outer_layer_provider": {
+          "type": "minecraft:dual_noise",
+          "seed": 666,
+          "noise": {
+            "base_octave": -2,
+            "octave_count": 4,
+            "normalize": "legacy",
+            "amplitude_modifiers": [
+              0.2,
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "scale": 1,
+          "variety": {
+            "min_inclusive": 1,
+            "max_inclusive": 1.75
+          },
+          "slow_noise": {
+            "base_octave": -5,
+            "octave_count": 5,
+            "normalize": "legacy",
+            "amplitude_modifiers": [
+              0.6,
+              1.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "slow_scale": 1,
+          "states": [
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:crying_obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            },
+            {
+              "id": "minecraft:obsidian"
+            }
+          ]
+        }
+      },
+      "crack": {
+        "base_crack_size": 2.0,
+        "crack_point_offset": 2,
+        "generate_crack_chance": 0.0
+      },
+      "invalid_blocks_threshold": 1,
+      "layers": {
+        "filling": 0.1,
+        "inner_layer": 0.1,
+        "middle_layer": 0.1,
+        "outer_layer": 0.5
+      },
+      "max_gen_offset": 16,
+      "min_gen_offset": -16,
+      "noise_multiplier": 0.1,
+      "placements_require_layer0_alternate": false,
+      "use_alternate_layer0_chance": 0.0,
+      "use_potential_placements_chance": 0.0
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 50
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 1,
+          "min": -1,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 13,
+          "min_inclusive": -12
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 1,
+          "min": -1,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": 0,
+        "y": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 12,
+          "min_inclusive": -13
+        },
+        "z": 0
+      }
+    ]
+  }
+}

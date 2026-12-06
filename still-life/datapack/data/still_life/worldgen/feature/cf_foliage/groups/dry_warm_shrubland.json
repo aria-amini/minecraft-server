@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "still_life:pf_foliage/bushes/birch_bush",
+  "features": [
+    {
+      "chance": 0.4,
+      "feature": "still_life:pf_foliage/bushes/birch_bush_small"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/bushes/birch_bush"
+    },
+    {
+      "chance": 0.025,
+      "feature": "still_life:pf_foliage/trees/juniper"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/bushes/oak_bush_big"
+    },
+    {
+      "chance": 0.05,
+      "feature": "still_life:pf_foliage/trees/yucca_small"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/bushes/sagebrush"
+    },
+    {
+      "chance": 0.6,
+      "feature": "still_life:pf_foliage/bushes/oak_bush"
+    }
+  ]
+}

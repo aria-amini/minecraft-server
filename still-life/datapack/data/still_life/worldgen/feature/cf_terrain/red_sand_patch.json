@@ -1,0 +1,107 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:disk",
+      "half_height": 2,
+      "radius": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 4,
+        "min_inclusive": 3
+      },
+      "state_provider": {
+        "type": "minecraft:rule_based",
+        "fallback": {
+          "id": "minecraft:air"
+        },
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:red_sandstone"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:terracotta",
+                "minecraft:red_terracotta",
+                "minecraft:orange_terracotta",
+                "minecraft:brown_terracotta",
+                "minecraft:white_terracotta",
+                "minecraft:light_gray_terracotta",
+                "minecraft:stone",
+                "minecraft:deepslate"
+              ],
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:red_sand"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                -2,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:red_sandstone"
+            }
+          }
+        ]
+      },
+      "target": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:air"
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 20
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        }
+      }
+    ]
+  }
+}
