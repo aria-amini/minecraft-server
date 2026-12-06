@@ -1,13 +1,13 @@
 name = "Distant Horizons SeedGen"
-filename = "Distant Horizons SeedGen 0.9.1 for 26.2 Fabric.jar"
+filename = "Distant Horizons SeedGen 0.9.1 for 26.3 Fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iUGLCJTI/versions/v75Xb7I2/Distant%20Horizons%20SeedGen%200.9.1%20for%2026.2%20Fabric.jar"
+url = "https://cdn.modrinth.com/data/iUGLCJTI/versions/7hGTqcL4/Distant%20Horizons%20SeedGen%200.9.1%20for%2026.3%20Fabric.jar"
 hash-format = "sha512"
-hash = "08d4606cf062e9ca3795d59a677906f33fcfe6e1c868cfd1945d5f30491ccd94b63b13bfeffc2b9d688bd3ab9dbbde03cb4c1728b30fd30b3a4e6a2555ea5393"
+hash = "9910277c6615a0e542e9ecd2a8ef184a0c076b249deff5fb94e2643883d121df1abefb455e1866848ff3e7fb98e9daddcd4e3c9934704f572fb5c015b15241c0"
 
 [update]
 [update.modrinth]
 mod-id = "iUGLCJTI"
-version = "v75Xb7I2"
+version = "7hGTqcL4"

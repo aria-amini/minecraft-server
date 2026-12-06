@@ -1,13 +1,13 @@
 name = "Aria's Server"
 author = "aria-amini"
-version = "0.1.0"
+version = "0.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e5178943448e91e7541d6bac8b211f02e3c05e8a0b858c6fe937168a3985b362"
+hash = "af1ba18bb2740739428f157828f89af57e904e56687198727ef69913b3a03e4b"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "26.2"
+minecraft = "26.3"
