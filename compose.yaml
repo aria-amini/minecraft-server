@@ -10,8 +10,10 @@ services:
     environment:
       EULA: "TRUE"
       # Versions and server-side mods come from the pack (built by CI).
+      # server:update sets PACK_TAG to pack/pack.toml's version, so the server runs
+      # exactly what is on main (and a new version is a new URL, never a stale cache).
       TYPE: MODRINTH
-      MODRINTH_MODPACK: https://github.com/aria-amini/minecraft-server/releases/download/latest/clubhouse-discord-minecraft.mrpack
+      MODRINTH_MODPACK: https://github.com/aria-amini/minecraft-server/releases/download/${PACK_TAG:-latest}/clubhouse-discord-minecraft.mrpack
       MEMORY: 6G # testing VM: ~10 GB free alongside other services
       JVM_XX_OPTS: -XX:+UseZGC
       MOTD: Aria's Server
