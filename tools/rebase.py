@@ -157,6 +157,20 @@ def main():
     rule["sequence"] = [seq[0], MC + "overworld/copper_ore_vein", MC + "overworld/iron_ore_vein"] + seq[1:]
     dump(os.path.join(a.out, "data/still_life/worldgen/material_rule/overworld.json"), rule)
 
+    # --- carvers --------------------------------------------------------------
+    # Lithosphere 1.9 sets every overworld carver it overrides to probability 0
+    # on 26.3 (its <=26.2 overlay keeps cave 0.01 / canyon 0.01 / extra 0.45).
+    # Still Life overrides the same three files. Mirror Lithosphere where Still
+    # Life only tuned Lithosphere's carver (canyon: 0.0075 vs Lithosphere's
+    # 0.01); keep Still Life's own deep-canyon "cave" carver (its own design,
+    # Lithosphere's cave was already 0) and cave_extra_underground (already 0).
+    cdir = os.path.join(a.out, W, "carver")
+    l19c = load(os.path.join(L19, W, "carver/canyon.json"))
+    assert l19c["probability"] == 0.0
+    can = load(os.path.join(cdir, "canyon.json"))
+    can["probability"] = 0.0
+    dump(os.path.join(cdir, "canyon.json"), can)
+
     # --- erosion ------------------------------------------------------------
     sl_ero = C.density(load(os.path.join(a.src, W, "density_function/overworld/erosion.json")))
     l19_ero = load(os.path.join(L19, W, "density_function/overworld/erosion.json"))

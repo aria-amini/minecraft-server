@@ -1,6 +1,6 @@
 {
   "type": "minecraft:canyon",
-  "probability": 0.0075,
+  "probability": 0.0,
   "shape": {
     "distance_factor": {
       "type": "minecraft:uniform",
