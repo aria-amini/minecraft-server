@@ -15,6 +15,10 @@ rivers.
 Send Aria your Minecraft username to get whitelisted. Mods update
 automatically on every launch.
 
+Shaders start on (Photon). If the game stutters, open **Options → Video
+Settings → Shader Packs** and pick `complementary-reimagined.zip`, or turn
+shaders off.
+
 Using the Modrinth App? Import the
 [`.mrpack`](../../releases/download/latest/Arias-Server.mrpack) instead
 (no auto-updates).
@@ -27,9 +31,16 @@ Setup: Docker Desktop, `mise install`, playit tunnel to `127.0.0.1:25565`,
 ```sh
 docker compose up -d             # start
 mise run pack:add <slug>         # add mod; set side in its .pw.toml
-mise run pack:refresh            # after any pack/ edit, then push
+mise run pack:update             # update unpinned mods (packwiz pin <mod> holds one)
+mise run pack:refresh            # after any pack/ edit
 mise run server:update           # after CI: pull + restart
 mise run server:console          # whitelist add / op
 ```
+
+Change the pack in a PR and bump `version` in `pack/pack.toml`. CI builds
+the downloads on the PR (Actions → run → `downloads` artifact) so you can
+test them in Prism before merging. Merging publishes `latest`, which friends
+and the server install from, plus a `v<version>` release for the record.
+To roll back, revert the merge.
 
 Backups: `backups/`, every 6 h, kept 7 days.
