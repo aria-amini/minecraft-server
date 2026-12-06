@@ -154,7 +154,16 @@ def main():
     rule = drop_unknown_biomes(C.material_rule(sl["surface_rule"]), set(pack_biomes(a.out)) | VANILLA_OVERWORLD_EXTRA)
     seq = rule["sequence"]
     assert C.short(seq[0]["if_true"]["type"]) == "vertical_gradient" and seq[0]["if_true"]["random_name"] == MC + "bedrock_floor"
-    rule["sequence"] = [seq[0], MC + "overworld/copper_ore_vein", MC + "overworld/iron_ore_vein"] + seq[1:]
+    # Lithosphere 1.9 injects vanilla's sulfur_caves biome near its volcanoes
+    # (lithostitched biome_injector, also in Still Life worlds). Vanilla gives
+    # that biome its sulfur bands through the overworld material rule, which
+    # Still Life replaces, so add the band rule for that biome too.
+    sulfur = {
+        "type": MC + "condition",
+        "if_true": {"type": MC + "biome", "biome_is": MC + "sulfur_caves"},
+        "then_run": MC + "overworld/sulfur_cave_bands",
+    }
+    rule["sequence"] = [seq[0], MC + "overworld/copper_ore_vein", MC + "overworld/iron_ore_vein", sulfur] + seq[1:]
     dump(os.path.join(a.out, "data/still_life/worldgen/material_rule/overworld.json"), rule)
 
     # --- carvers --------------------------------------------------------------
