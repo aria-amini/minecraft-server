@@ -1,0 +1,112 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:disk",
+      "half_height": 3,
+      "radius": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 4,
+        "min_inclusive": 3
+      },
+      "state_provider": {
+        "type": "minecraft:rule_based",
+        "fallback": {
+          "id": "minecraft:air"
+        },
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:deepslate",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:pale_moss_block"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:stone",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:pale_moss_block"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:tuff",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:pale_moss_block"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:resin_block",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:pale_moss_block"
+            }
+          }
+        ]
+      },
+      "target": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:air"
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 20
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "feature": {
+	  "feature": {
+		  "type": "minecraft:disk",
+		  "config": {
+			"half_height": 1,
+			"radius": {
+			  "type": "minecraft:uniform",
+			  "max_inclusive": 4,
+			  "min_inclusive": 3
+			},
+			"state_provider": {
+			  "fallback": {
+				"type": "minecraft:simple_state_provider",
+				"state": {
+				  "Name": "minecraft:magma_block"
+				}
+			  },
+			  "rules": [
+			  ]
+			},
+			"target": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": [
+				"minecraft:lava"
+			  ]
+			}
+		  }
+	    },
+		"placement": [
+			{
+			  "type": "minecraft:block_predicate_filter",
+			  "predicate": {
+				"type": "minecraft:all_of",
+				"predicates": [
+					{
+						"type": "minecraft:any_of",
+						"predicates": [
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:air"
+							],
+							"offset": [
+							  0,
+							  1,
+							  0
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:air"
+							],
+							"offset": [
+							  0,
+							  2,
+							  0
+							]
+						  }
+						]
+					},
+					{
+						"type": "minecraft:any_of",
+						"predicates": [
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  0,
+							  0,
+							  2
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  0,
+							  0,
+							  -2
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  2,
+							  0,
+							  0
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  -2,
+							  0,
+							  0
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  0,
+							  2,
+							  0
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  0,
+							  1,
+							  0
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  1,
+							  1,
+							  0
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  -1,
+							  1,
+							  0
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  0,
+							  1,
+							  1
+							]
+						  },
+						  {
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+							  "minecraft:brown_terracotta",
+							  "minecraft:tuff",
+							  "minecraft:granite",
+							  "minecraft:andesite",
+							  "minecraft:diorite",
+							  "minecraft:deepslate",
+							  "minecraft:stone",
+							  "minecraft:podzol",
+							  "minecraft:coarse_dirt",
+							  "minecraft:mangrove_leaves",
+							  "minecraft:rooted_dirt",
+							  "minecraft:hanging_roots",
+							  "minecraft:pumpkin",
+							  "minecraft:carved_pumpkin",
+							  "minecraft:jack_o_lantern",
+							  "minecraft:dark_oak_wood",
+							  "minecraft:dark_oak_log",
+							  "minecraft:oak_leaves",
+							  "minecraft:dead_bush",
+							  "minecraft:mangrove_roots"
+							],
+							"offset": [
+							  0,
+							  1,
+							  -1
+							]
+						  }
+						]
+					}
+				]
+			  }
+			}
+		]
+    },
+    "tries": 30,
+    "xz_spread": 10,
+    "y_spread": 10
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "half_height": 1,
+    "radius": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 7,
+      "min_inclusive": 5
+    },
+    "state_provider": {
+      "fallback": {
+		"type": "minecraft:dual_noise_provider",
+		"seed": 777,
+		"noise": {
+		  "firstOctave": -7,
+		  "amplitudes": [
+			0.5,
+			0.5,
+			0.5,
+			0.5
+		  ]
+		},
+		"scale": 1,
+		"variety": {
+		  "min_inclusive": 1,
+		  "max_inclusive": 1
+		},
+		"slow_noise": {
+		  "firstOctave": -10,
+		  "amplitudes": [
+			1.0,
+			1.0,
+			0.0,
+			1.0
+		  ]
+		},
+		"slow_scale": 2,
+		"states": [
+		  {
+			"Name": "minecraft:sand"
+		  },
+		  {
+			"Name": "minecraft:sand"
+		  },
+		  {
+			"Name": "minecraft:sand"
+		  },
+		  {
+			"Name": "minecraft:sand"
+		  },
+		  {
+			"Name": "minecraft:packed_mud"
+		  },
+		  {
+			"Name": "minecraft:packed_mud"
+		  },
+		  {
+			"Name": "minecraft:red_sand"
+		  },
+		  {
+			"Name": "minecraft:red_sand"
+		  },
+		  {
+			"Name": "minecraft:red_sand"
+		  },
+		  {
+			"Name": "minecraft:red_sand"
+		  },
+		  {
+			"Name": "minecraft:red_sand"
+		  },
+		  {
+			"Name": "minecraft:red_sand"
+		  }
+		]
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+			  "minecraft:water",
+			  "minecraft:seagrass",
+			  "minecraft:tall_seagrass"
+			],
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          },
+          "then": {
+            "type": "minecraft:simple_state_provider",
+            "state": {
+              "Name": "minecraft:water"
+            }
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+			  "minecraft:water",
+			  "minecraft:calcite",
+			  "minecraft:seagrass",
+			  "minecraft:tall_seagrass"
+			],
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          },
+          "then": {
+			"type": "minecraft:simple_state_provider",
+			"state": {
+			  "Name": "minecraft:water"
+			}
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+			  "minecraft:water",
+			  "minecraft:seagrass",
+			  "minecraft:tall_seagrass"
+			],
+            "offset": [
+              0,
+              -1,
+              1
+            ]
+          },
+          "then": {
+            "type": "minecraft:simple_state_provider",
+            "state": {
+              "Name": "minecraft:water"
+            }
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+			  "minecraft:water",
+			  "minecraft:seagrass",
+			  "minecraft:tall_seagrass"
+			],
+            "offset": [
+              0,
+              -1,
+              -1
+            ]
+          },
+          "then": {
+            "type": "minecraft:simple_state_provider",
+            "state": {
+              "Name": "minecraft:water"
+            }
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+			  "minecraft:water",
+			  "minecraft:seagrass",
+			  "minecraft:tall_seagrass"
+			],
+            "offset": [
+              1,
+              -1,
+              0
+            ]
+          },
+          "then": {
+            "type": "minecraft:simple_state_provider",
+            "state": {
+              "Name": "minecraft:water"
+            }
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+			  "minecraft:water",
+			  "minecraft:seagrass",
+			  "minecraft:tall_seagrass"
+			],
+            "offset": [
+              -1,
+              -1,
+              0
+            ]
+          },
+          "then": {
+            "type": "minecraft:simple_state_provider",
+            "state": {
+              "Name": "minecraft:water"
+            }
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:water",
+            "offset": [
+              0,
+              1,
+              0
+            ]
+          },
+          "then": {
+			"type": "minecraft:dual_noise_provider",
+			"seed": 777,
+			"noise": {
+			  "firstOctave": -4,
+			  "amplitudes": [
+				0.5,
+				0.5,
+				0.5,
+				0.5
+			  ]
+			},
+			"scale": 1,
+			"variety": {
+			  "min_inclusive": 1,
+			  "max_inclusive": 1
+			},
+			"slow_noise": {
+			  "firstOctave": -7,
+			  "amplitudes": [
+				1.0,
+				1.0,
+				0.0,
+				1.0
+			  ]
+			},
+			"slow_scale": 2,
+			"states": [
+			  {
+				"Name": "minecraft:packed_mud"
+			  },
+			  {
+				"Name": "minecraft:packed_mud"
+			  },
+			  {
+				"Name": "minecraft:packed_mud"
+			  },
+			  {
+				"Name": "minecraft:packed_mud"
+			  },
+			  {
+				"Name": "minecraft:mud"
+			  },
+			  {
+				"Name": "minecraft:mud"
+			  },
+			  {
+				"Name": "minecraft:mud"
+			  },
+			  {
+				"Name": "minecraft:packed_mud"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  }
+			]
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air",
+            "offset": [
+              0,
+              1,
+              0
+            ]
+          },
+          "then": {
+			"type": "minecraft:dual_noise_provider",
+			"seed": 777,
+			"noise": {
+			  "firstOctave": -5,
+			  "amplitudes": [
+				0.5,
+				0.5,
+				0.5,
+				0.5
+			  ]
+			},
+			"scale": 1,
+			"variety": {
+			  "min_inclusive": 1,
+			  "max_inclusive": 1
+			},
+			"slow_noise": {
+			  "firstOctave": -8,
+			  "amplitudes": [
+				1.0,
+				1.0,
+				0.0,
+				1.0
+			  ]
+			},
+			"slow_scale": 2,
+			"states": [
+			  {
+				"Name": "minecraft:sand"
+			  },
+			  {
+				"Name": "minecraft:sand"
+			  },
+			  {
+				"Name": "minecraft:sand"
+			  },
+			  {
+				"Name": "minecraft:sand"
+			  },
+			  {
+				"Name": "minecraft:packed_mud"
+			  },
+			  {
+				"Name": "minecraft:packed_mud"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  },
+			  {
+				"Name": "minecraft:red_sand"
+			  }
+			]
+          }
+        }
+      ]
+    },
+    "target": {
+      "type": "minecraft:matching_blocks",
+      "blocks": [
+        "minecraft:water"
+      ]
+    }
+  }
+}

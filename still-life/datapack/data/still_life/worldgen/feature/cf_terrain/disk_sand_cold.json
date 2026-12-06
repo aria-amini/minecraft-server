@@ -1,0 +1,107 @@
+{
+  "type": "minecraft:disk",
+  "half_height": 1,
+  "radius": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 8,
+    "min_inclusive": 6
+  },
+  "state_provider": {
+    "type": "minecraft:rule_based",
+    "fallback": {
+      "type": "minecraft:dual_noise",
+      "seed": 888,
+      "noise": {
+        "base_octave": -9,
+        "octave_count": 6,
+        "normalize": "legacy",
+        "amplitude_modifiers": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.05,
+          0.01
+        ]
+      },
+      "scale": 1,
+      "variety": {
+        "min_inclusive": 1,
+        "max_inclusive": 1
+      },
+      "slow_noise": {
+        "base_octave": -11,
+        "octave_count": 6,
+        "normalize": "legacy",
+        "amplitude_modifiers": [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "slow_scale": 2,
+      "states": [
+        {
+          "id": "minecraft:mud"
+        },
+        {
+          "id": "minecraft:mud"
+        },
+        {
+          "id": "minecraft:mud"
+        },
+        {
+          "id": "minecraft:mud"
+        },
+        {
+          "id": "minecraft:mud"
+        },
+        {
+          "id": "minecraft:gravel"
+        },
+        {
+          "id": "minecraft:gravel"
+        },
+        {
+          "id": "minecraft:gravel"
+        },
+        {
+          "id": "minecraft:gravel"
+        },
+        {
+          "id": "minecraft:gravel"
+        },
+        {
+          "id": "minecraft:gravel"
+        }
+      ]
+    },
+    "rules": [
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:air",
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "then": {
+          "id": "minecraft:stone"
+        }
+      }
+    ]
+  },
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:mud",
+      "minecraft:dirt",
+      "minecraft:grass_block"
+    ]
+  }
+}

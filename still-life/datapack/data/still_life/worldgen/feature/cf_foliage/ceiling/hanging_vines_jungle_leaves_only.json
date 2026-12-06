@@ -1,0 +1,463 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:simple_random_selector",
+      "features": [
+        {
+          "feature": {
+            "type": "minecraft:block_column",
+            "allowed_placement": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            },
+            "direction": "down",
+            "layers": [
+              {
+                "height": {
+                  "type": "minecraft:weighted_list",
+                  "distribution": [
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 12,
+                        "min_inclusive": 2
+                      },
+                      "weight": 1
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 9,
+                        "min_inclusive": 2
+                      },
+                      "weight": 5
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 4,
+                        "min_inclusive": 2
+                      },
+                      "weight": 10
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 7,
+                        "min_inclusive": 2
+                      },
+                      "weight": 10
+                    }
+                  ]
+                },
+                "provider": {
+                  "id": "minecraft:vine",
+                  "properties": {
+                    "east": "true",
+                    "west": "false",
+                    "north": "false",
+                    "south": "false"
+                  }
+                }
+              },
+              {
+                "height": 1,
+                "provider": {
+                  "id": "minecraft:light",
+                  "properties": {
+                    "level": "0"
+                  }
+                }
+              }
+            ],
+            "prioritize_tip": true
+          },
+          "placement": [
+            {
+              "type": "minecraft:environment_scan",
+              "allowed_search_condition": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "minecraft:air"
+              },
+              "direction_of_search": "up",
+              "max_steps": 12,
+              "target_condition": {
+                "type": "minecraft:all_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      1,
+                      0,
+                      0
+                    ],
+                    "blocks": "minecraft:jungle_leaves"
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "blocks": "minecraft:air"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "feature": {
+            "type": "minecraft:block_column",
+            "allowed_placement": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            },
+            "direction": "down",
+            "layers": [
+              {
+                "height": {
+                  "type": "minecraft:weighted_list",
+                  "distribution": [
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 12,
+                        "min_inclusive": 2
+                      },
+                      "weight": 1
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 9,
+                        "min_inclusive": 2
+                      },
+                      "weight": 5
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 4,
+                        "min_inclusive": 2
+                      },
+                      "weight": 10
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 7,
+                        "min_inclusive": 2
+                      },
+                      "weight": 10
+                    }
+                  ]
+                },
+                "provider": {
+                  "id": "minecraft:vine",
+                  "properties": {
+                    "east": "false",
+                    "west": "true",
+                    "north": "false",
+                    "south": "false"
+                  }
+                }
+              },
+              {
+                "height": 1,
+                "provider": {
+                  "id": "minecraft:light",
+                  "properties": {
+                    "level": "0"
+                  }
+                }
+              }
+            ],
+            "prioritize_tip": true
+          },
+          "placement": [
+            {
+              "type": "minecraft:environment_scan",
+              "allowed_search_condition": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "minecraft:air"
+              },
+              "direction_of_search": "up",
+              "max_steps": 12,
+              "target_condition": {
+                "type": "minecraft:all_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      -1,
+                      0,
+                      0
+                    ],
+                    "blocks": "minecraft:jungle_leaves"
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "blocks": "minecraft:air"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "feature": {
+            "type": "minecraft:block_column",
+            "allowed_placement": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            },
+            "direction": "down",
+            "layers": [
+              {
+                "height": {
+                  "type": "minecraft:weighted_list",
+                  "distribution": [
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 12,
+                        "min_inclusive": 2
+                      },
+                      "weight": 1
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 9,
+                        "min_inclusive": 2
+                      },
+                      "weight": 5
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 4,
+                        "min_inclusive": 2
+                      },
+                      "weight": 10
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 7,
+                        "min_inclusive": 2
+                      },
+                      "weight": 10
+                    }
+                  ]
+                },
+                "provider": {
+                  "id": "minecraft:vine",
+                  "properties": {
+                    "east": "false",
+                    "west": "false",
+                    "north": "true",
+                    "south": "false"
+                  }
+                }
+              },
+              {
+                "height": 1,
+                "provider": {
+                  "id": "minecraft:light",
+                  "properties": {
+                    "level": "0"
+                  }
+                }
+              }
+            ],
+            "prioritize_tip": true
+          },
+          "placement": [
+            {
+              "type": "minecraft:environment_scan",
+              "allowed_search_condition": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "minecraft:air"
+              },
+              "direction_of_search": "up",
+              "max_steps": 12,
+              "target_condition": {
+                "type": "minecraft:all_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "blocks": "minecraft:jungle_leaves"
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "blocks": "minecraft:air"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "feature": {
+            "type": "minecraft:block_column",
+            "allowed_placement": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            },
+            "direction": "down",
+            "layers": [
+              {
+                "height": {
+                  "type": "minecraft:weighted_list",
+                  "distribution": [
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 12,
+                        "min_inclusive": 2
+                      },
+                      "weight": 1
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 9,
+                        "min_inclusive": 2
+                      },
+                      "weight": 5
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 4,
+                        "min_inclusive": 2
+                      },
+                      "weight": 10
+                    },
+                    {
+                      "data": {
+                        "type": "minecraft:uniform",
+                        "max_inclusive": 7,
+                        "min_inclusive": 2
+                      },
+                      "weight": 10
+                    }
+                  ]
+                },
+                "provider": {
+                  "id": "minecraft:vine",
+                  "properties": {
+                    "east": "false",
+                    "west": "false",
+                    "north": "false",
+                    "south": "true"
+                  }
+                }
+              },
+              {
+                "height": 1,
+                "provider": {
+                  "id": "minecraft:light",
+                  "properties": {
+                    "level": "0"
+                  }
+                }
+              }
+            ],
+            "prioritize_tip": true
+          },
+          "placement": [
+            {
+              "type": "minecraft:environment_scan",
+              "allowed_search_condition": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "minecraft:air"
+              },
+              "direction_of_search": "up",
+              "max_steps": 12,
+              "target_condition": {
+                "type": "minecraft:all_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      0,
+                      1
+                    ],
+                    "blocks": "minecraft:jungle_leaves"
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "offset": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "blocks": "minecraft:air"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 50
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 6,
+          "min": -6,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 10,
+          "min_inclusive": -10
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 6,
+          "min": -6,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": 0,
+        "y": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 10,
+          "min_inclusive": -10
+        },
+        "z": 0
+      }
+    ]
+  }
+}

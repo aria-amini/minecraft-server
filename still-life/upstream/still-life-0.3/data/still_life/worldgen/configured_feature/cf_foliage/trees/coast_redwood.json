@@ -1,0 +1,931 @@
+{
+		  "type": "minecraft:simple_random_selector",
+		  "config": {
+			"features": [
+			  {
+				"feature": {
+					"type": "minecraft:vegetation_patch",
+					"config": {
+						"surface": "floor",
+						"depth": 1,
+						"vertical_range": 4,
+						"extra_bottom_block_chance": 0,
+						"extra_edge_column_chance": 1,
+						"vegetation_chance": 1,
+						"xz_radius": 0,
+						"replaceable": "#minecraft:dirt",
+						"ground_state": {
+							"type": "minecraft:simple_state_provider",
+							"state": {
+								"Name": "minecraft:rooted_dirt"
+							}
+						},
+						"vegetation_feature": {
+							"feature": {
+								"type": "minecraft:tree",
+								"config": {
+								"decorators": [],
+								"dirt_provider": {
+								"type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:dirt"
+								  }
+								},
+								"foliage_placer": {
+								  "type": "minecraft:mega_pine_foliage_placer",
+								  "crown_height": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "offset": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "radius": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  }
+								},
+								"foliage_provider": {
+								  "type": "minecraft:weighted_state_provider",
+								  "entries": [
+									{
+									  "data": {
+										"Name": "minecraft:spruce_leaves",
+										"Properties": {
+										  "distance": "7",
+										  "persistent": "false",
+										  "waterlogged": "false"
+										}
+									  },
+									  "weight": 50
+									},
+									{
+									  "data": {"Name": "minecraft:air"},
+									  "weight": 10
+									}
+								  ]
+								},
+								"force_dirt": false,
+								"ignore_vines": false,
+								"minimum_size": {
+								  "type": "minecraft:two_layers_feature_size",
+								  "limit": 1,
+								  "lower_size": 0,
+								  "upper_size": 0
+								},
+								"trunk_placer": {
+								  "type": "minecraft:bending_trunk_placer",
+								  "base_height": 32,
+								  "bend_length": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 5,
+									"min_inclusive": 2
+								  },
+								  "height_rand_a": 22,
+								  "height_rand_b": 22,
+								  "min_height_for_leaves": 100
+								},
+								"trunk_provider": {
+								  "type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:stripped_mangrove_log",
+									"Properties": {
+									  "axis": "y"
+									}
+								  }
+								},
+								"root_placer": {
+								  "type": "minecraft:mangrove_root_placer",
+								  "above_root_placement": {
+									"above_root_placement_chance": 0.0,
+									"above_root_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:air"
+									  }
+									}
+								  },
+								  "mangrove_root_placement": {
+									"can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+									"max_root_length": 15,
+									"max_root_width": 1,
+									"muddy_roots_in": [
+									  "minecraft:mud",
+									  "minecraft:oak_log"
+									],
+									"muddy_roots_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:stripped_mangrove_wood",
+										"Properties": {
+										  "axis": "y"
+										}
+									  }
+									},
+									"random_skew_chance": 0.1
+								  },
+								  "root_provider": {
+									"type": "minecraft:simple_state_provider",
+									"state": {
+									  "Name": "minecraft:stripped_mangrove_wood",
+									  "Properties": {
+										  "axis": "y"
+									  }
+									}
+								  },
+								  "trunk_offset_y": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 1,
+									"min_inclusive": 0
+								  }
+								}
+							  }
+							},
+							"placement": [
+								{
+								  "type": "minecraft:count",
+								  "count": 12
+								}
+							]
+						}
+					}
+				},
+				"placement": []
+			  },
+			  {
+				"feature": {
+					"type": "minecraft:vegetation_patch",
+					"config": {
+						"surface": "floor",
+						"depth": 1,
+						"vertical_range": 4,
+						"extra_bottom_block_chance": 0,
+						"extra_edge_column_chance": 1,
+						"vegetation_chance": 1,
+						"xz_radius": 0,
+						"replaceable": "#minecraft:dirt",
+						"ground_state": {
+							"type": "minecraft:simple_state_provider",
+							"state": {
+								"Name": "minecraft:rooted_dirt"
+							}
+						},
+						"vegetation_feature": {
+							"feature": {
+								"type": "minecraft:tree",
+								"config": {
+								"decorators": [],
+								"dirt_provider": {
+								"type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:dirt"
+								  }
+								},
+								"foliage_placer": {
+								  "type": "minecraft:mega_pine_foliage_placer",
+								  "crown_height": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "offset": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "radius": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  }
+								},
+								"foliage_provider": {
+								  "type": "minecraft:weighted_state_provider",
+								  "entries": [
+									{
+									  "data": {
+										"Name": "minecraft:spruce_leaves",
+										"Properties": {
+										  "distance": "7",
+										  "persistent": "false",
+										  "waterlogged": "false"
+										}
+									  },
+									  "weight": 50
+									},
+									{
+									  "data": {"Name": "minecraft:air"},
+									  "weight": 10
+									}
+								  ]
+								},
+								"force_dirt": false,
+								"ignore_vines": false,
+								"minimum_size": {
+								  "type": "minecraft:two_layers_feature_size",
+								  "limit": 1,
+								  "lower_size": 0,
+								  "upper_size": 0
+								},
+								"trunk_placer": {
+								  "type": "minecraft:bending_trunk_placer",
+								  "base_height": 28,
+								  "bend_length": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 5,
+									"min_inclusive": 2
+								  },
+								  "height_rand_a": 22,
+								  "height_rand_b": 22,
+								  "min_height_for_leaves": 100
+								},
+								"trunk_provider": {
+								  "type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:stripped_mangrove_log",
+									"Properties": {
+									  "axis": "y"
+									}
+								  }
+								},
+								"root_placer": {
+								  "type": "minecraft:mangrove_root_placer",
+								  "above_root_placement": {
+									"above_root_placement_chance": 0.0,
+									"above_root_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:air"
+									  }
+									}
+								  },
+								  "mangrove_root_placement": {
+									"can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+									"max_root_length": 15,
+									"max_root_width": 1,
+									"muddy_roots_in": [
+									  "minecraft:mud",
+									  "minecraft:oak_log"
+									],
+									"muddy_roots_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:stripped_mangrove_wood",
+										"Properties": {
+										  "axis": "y"
+										}
+									  }
+									},
+									"random_skew_chance": 0.1
+								  },
+								  "root_provider": {
+									"type": "minecraft:simple_state_provider",
+									"state": {
+									  "Name": "minecraft:stripped_mangrove_wood",
+									  "Properties": {
+										  "axis": "y"
+									  }
+									}
+								  },
+								  "trunk_offset_y": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 1,
+									"min_inclusive": 0
+								  }
+								}
+							  }
+							},
+							"placement": [
+								{
+								  "type": "minecraft:count",
+								  "count": 12
+								}
+							]
+						}
+					}
+				},
+				"placement": []
+			  },
+			  {
+				"feature": {
+					"type": "minecraft:vegetation_patch",
+					"config": {
+						"surface": "floor",
+						"depth": 1,
+						"vertical_range": 4,
+						"extra_bottom_block_chance": 0,
+						"extra_edge_column_chance": 1,
+						"vegetation_chance": 1,
+						"xz_radius": 0,
+						"replaceable": "#minecraft:dirt",
+						"ground_state": {
+							"type": "minecraft:simple_state_provider",
+							"state": {
+								"Name": "minecraft:rooted_dirt"
+							}
+						},
+						"vegetation_feature": {
+							"feature": {
+								"type": "minecraft:tree",
+								"config": {
+								"decorators": [],
+								"dirt_provider": {
+								"type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:dirt"
+								  }
+								},
+								"foliage_placer": {
+								  "type": "minecraft:mega_pine_foliage_placer",
+								  "crown_height": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "offset": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "radius": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  }
+								},
+								"foliage_provider": {
+								  "type": "minecraft:weighted_state_provider",
+								  "entries": [
+									{
+									  "data": {
+										"Name": "minecraft:spruce_leaves",
+										"Properties": {
+										  "distance": "7",
+										  "persistent": "false",
+										  "waterlogged": "false"
+										}
+									  },
+									  "weight": 50
+									},
+									{
+									  "data": {"Name": "minecraft:air"},
+									  "weight": 10
+									}
+								  ]
+								},
+								"force_dirt": false,
+								"ignore_vines": false,
+								"minimum_size": {
+								  "type": "minecraft:two_layers_feature_size",
+								  "limit": 1,
+								  "lower_size": 0,
+								  "upper_size": 0
+								},
+								"trunk_placer": {
+								  "type": "minecraft:bending_trunk_placer",
+								  "base_height": 26,
+								  "bend_length": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 5,
+									"min_inclusive": 2
+								  },
+								  "height_rand_a": 22,
+								  "height_rand_b": 22,
+								  "min_height_for_leaves": 100
+								},
+								"trunk_provider": {
+								  "type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:stripped_mangrove_log",
+									"Properties": {
+									  "axis": "y"
+									}
+								  }
+								},
+								"root_placer": {
+								  "type": "minecraft:mangrove_root_placer",
+								  "above_root_placement": {
+									"above_root_placement_chance": 0.0,
+									"above_root_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:air"
+									  }
+									}
+								  },
+								  "mangrove_root_placement": {
+									"can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+									"max_root_length": 15,
+									"max_root_width": 1,
+									"muddy_roots_in": [
+									  "minecraft:mud",
+									  "minecraft:oak_log"
+									],
+									"muddy_roots_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:stripped_mangrove_wood",
+										"Properties": {
+										  "axis": "y"
+										}
+									  }
+									},
+									"random_skew_chance": 0.1
+								  },
+								  "root_provider": {
+									"type": "minecraft:simple_state_provider",
+									"state": {
+									  "Name": "minecraft:stripped_mangrove_wood",
+									  "Properties": {
+										  "axis": "y"
+									  }
+									}
+								  },
+								  "trunk_offset_y": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 1,
+									"min_inclusive": 0
+								  }
+								}
+							  }
+							},
+							"placement": [
+								{
+								  "type": "minecraft:count",
+								  "count": 12
+								}
+							]
+						}
+					}
+				},
+				"placement": []
+			  },
+			  {
+				"feature": {
+					"type": "minecraft:vegetation_patch",
+					"config": {
+						"surface": "floor",
+						"depth": 1,
+						"vertical_range": 4,
+						"extra_bottom_block_chance": 0,
+						"extra_edge_column_chance": 1,
+						"vegetation_chance": 1,
+						"xz_radius": 0,
+						"replaceable": "#minecraft:dirt",
+						"ground_state": {
+							"type": "minecraft:simple_state_provider",
+							"state": {
+								"Name": "minecraft:rooted_dirt"
+							}
+						},
+						"vegetation_feature": {
+							"feature": {
+								"type": "minecraft:tree",
+								"config": {
+								"decorators": [],
+								"dirt_provider": {
+								"type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:dirt"
+								  }
+								},
+								"foliage_placer": {
+								  "type": "minecraft:mega_pine_foliage_placer",
+								  "crown_height": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "offset": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "radius": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  }
+								},
+								"foliage_provider": {
+								  "type": "minecraft:weighted_state_provider",
+								  "entries": [
+									{
+									  "data": {
+										"Name": "minecraft:spruce_leaves",
+										"Properties": {
+										  "distance": "7",
+										  "persistent": "false",
+										  "waterlogged": "false"
+										}
+									  },
+									  "weight": 50
+									},
+									{
+									  "data": {"Name": "minecraft:air"},
+									  "weight": 10
+									}
+								  ]
+								},
+								"force_dirt": false,
+								"ignore_vines": false,
+								"minimum_size": {
+								  "type": "minecraft:two_layers_feature_size",
+								  "limit": 1,
+								  "lower_size": 0,
+								  "upper_size": 0
+								},
+								"trunk_placer": {
+								  "type": "minecraft:bending_trunk_placer",
+								  "base_height": 24,
+								  "bend_length": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 5,
+									"min_inclusive": 2
+								  },
+								  "height_rand_a": 22,
+								  "height_rand_b": 22,
+								  "min_height_for_leaves": 100
+								},
+								"trunk_provider": {
+								  "type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:stripped_mangrove_log",
+									"Properties": {
+									  "axis": "y"
+									}
+								  }
+								},
+								"root_placer": {
+								  "type": "minecraft:mangrove_root_placer",
+								  "above_root_placement": {
+									"above_root_placement_chance": 0.0,
+									"above_root_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:air"
+									  }
+									}
+								  },
+								  "mangrove_root_placement": {
+									"can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+									"max_root_length": 15,
+									"max_root_width": 1,
+									"muddy_roots_in": [
+									  "minecraft:mud",
+									  "minecraft:oak_log"
+									],
+									"muddy_roots_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:stripped_mangrove_wood",
+										"Properties": {
+										  "axis": "y"
+										}
+									  }
+									},
+									"random_skew_chance": 0.1
+								  },
+								  "root_provider": {
+									"type": "minecraft:simple_state_provider",
+									"state": {
+									  "Name": "minecraft:stripped_mangrove_wood",
+									  "Properties": {
+										  "axis": "y"
+									  }
+									}
+								  },
+								  "trunk_offset_y": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 1,
+									"min_inclusive": 0
+								  }
+								}
+							  }
+							},
+							"placement": [
+								{
+								  "type": "minecraft:count",
+								  "count": 12
+								}
+							]
+						}
+					}
+				},
+				"placement": []
+			  },
+			  {
+				"feature": {
+					"type": "minecraft:vegetation_patch",
+					"config": {
+						"surface": "floor",
+						"depth": 1,
+						"vertical_range": 4,
+						"extra_bottom_block_chance": 0,
+						"extra_edge_column_chance": 1,
+						"vegetation_chance": 1,
+						"xz_radius": 0,
+						"replaceable": "#minecraft:dirt",
+						"ground_state": {
+							"type": "minecraft:simple_state_provider",
+							"state": {
+								"Name": "minecraft:rooted_dirt"
+							}
+						},
+						"vegetation_feature": {
+							"feature": {
+								"type": "minecraft:tree",
+								"config": {
+								"decorators": [],
+								"dirt_provider": {
+								"type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:dirt"
+								  }
+								},
+								"foliage_placer": {
+								  "type": "minecraft:mega_pine_foliage_placer",
+								  "crown_height": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "offset": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "radius": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  }
+								},
+								"foliage_provider": {
+								  "type": "minecraft:weighted_state_provider",
+								  "entries": [
+									{
+									  "data": {
+										"Name": "minecraft:spruce_leaves",
+										"Properties": {
+										  "distance": "7",
+										  "persistent": "false",
+										  "waterlogged": "false"
+										}
+									  },
+									  "weight": 50
+									},
+									{
+									  "data": {"Name": "minecraft:air"},
+									  "weight": 10
+									}
+								  ]
+								},
+								"force_dirt": false,
+								"ignore_vines": false,
+								"minimum_size": {
+								  "type": "minecraft:two_layers_feature_size",
+								  "limit": 1,
+								  "lower_size": 0,
+								  "upper_size": 0
+								},
+								"trunk_placer": {
+								  "type": "minecraft:bending_trunk_placer",
+								  "base_height": 22,
+								  "bend_length": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 5,
+									"min_inclusive": 2
+								  },
+								  "height_rand_a": 21,
+								  "height_rand_b": 21,
+								  "min_height_for_leaves": 100
+								},
+								"trunk_provider": {
+								  "type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:stripped_mangrove_log",
+									"Properties": {
+									  "axis": "y"
+									}
+								  }
+								},
+								"root_placer": {
+								  "type": "minecraft:mangrove_root_placer",
+								  "above_root_placement": {
+									"above_root_placement_chance": 0.0,
+									"above_root_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:air"
+									  }
+									}
+								  },
+								  "mangrove_root_placement": {
+									"can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+									"max_root_length": 15,
+									"max_root_width": 1,
+									"muddy_roots_in": [
+									  "minecraft:mud",
+									  "minecraft:oak_log"
+									],
+									"muddy_roots_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:stripped_mangrove_wood",
+										"Properties": {
+										  "axis": "y"
+										}
+									  }
+									},
+									"random_skew_chance": 0.1
+								  },
+								  "root_provider": {
+									"type": "minecraft:simple_state_provider",
+									"state": {
+									  "Name": "minecraft:stripped_mangrove_wood",
+									  "Properties": {
+										  "axis": "y"
+									  }
+									}
+								  },
+								  "trunk_offset_y": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 1,
+									"min_inclusive": 0
+								  }
+								}
+							  }
+							},
+							"placement": [
+								{
+								  "type": "minecraft:count",
+								  "count": 12
+								}
+							]
+						}
+					}
+				},
+				"placement": []
+			  },
+			  {
+				"feature": {
+					"type": "minecraft:vegetation_patch",
+					"config": {
+						"surface": "floor",
+						"depth": 1,
+						"vertical_range": 4,
+						"extra_bottom_block_chance": 0,
+						"extra_edge_column_chance": 1,
+						"vegetation_chance": 1,
+						"xz_radius": 0,
+						"replaceable": "#minecraft:dirt",
+						"ground_state": {
+							"type": "minecraft:simple_state_provider",
+							"state": {
+								"Name": "minecraft:rooted_dirt"
+							}
+						},
+						"vegetation_feature": {
+							"feature": {
+								"type": "minecraft:tree",
+								"config": {
+								"decorators": [],
+								"dirt_provider": {
+								"type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:dirt"
+								  }
+								},
+								"foliage_placer": {
+								  "type": "minecraft:mega_pine_foliage_placer",
+								  "crown_height": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "offset": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  },
+								  "radius": {
+									"type": "minecraft:uniform",
+									  "max_inclusive": 4,
+									  "min_inclusive": 3
+								  }
+								},
+								"foliage_provider": {
+								  "type": "minecraft:weighted_state_provider",
+								  "entries": [
+									{
+									  "data": {
+										"Name": "minecraft:spruce_leaves",
+										"Properties": {
+										  "distance": "7",
+										  "persistent": "false",
+										  "waterlogged": "false"
+										}
+									  },
+									  "weight": 50
+									},
+									{
+									  "data": {"Name": "minecraft:air"},
+									  "weight": 10
+									}
+								  ]
+								},
+								"force_dirt": false,
+								"ignore_vines": false,
+								"minimum_size": {
+								  "type": "minecraft:two_layers_feature_size",
+								  "limit": 1,
+								  "lower_size": 0,
+								  "upper_size": 0
+								},
+								"trunk_placer": {
+								  "type": "minecraft:bending_trunk_placer",
+								  "base_height": 21,
+								  "bend_length": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 5,
+									"min_inclusive": 2
+								  },
+								  "height_rand_a": 20,
+								  "height_rand_b": 20,
+								  "min_height_for_leaves": 100
+								},
+								"trunk_provider": {
+								  "type": "minecraft:simple_state_provider",
+								  "state": {
+									"Name": "minecraft:stripped_mangrove_log",
+									"Properties": {
+									  "axis": "y"
+									}
+								  }
+								},
+								"root_placer": {
+								  "type": "minecraft:mangrove_root_placer",
+								  "above_root_placement": {
+									"above_root_placement_chance": 0.0,
+									"above_root_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:air"
+									  }
+									}
+								  },
+								  "mangrove_root_placement": {
+									"can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+									"max_root_length": 15,
+									"max_root_width": 1,
+									"muddy_roots_in": [
+									  "minecraft:mud",
+									  "minecraft:oak_log"
+									],
+									"muddy_roots_provider": {
+									  "type": "minecraft:simple_state_provider",
+									  "state": {
+										"Name": "minecraft:stripped_mangrove_wood",
+										"Properties": {
+										  "axis": "y"
+										}
+									  }
+									},
+									"random_skew_chance": 0.1
+								  },
+								  "root_provider": {
+									"type": "minecraft:simple_state_provider",
+									"state": {
+									  "Name": "minecraft:stripped_mangrove_wood",
+									  "Properties": {
+										  "axis": "y"
+									  }
+									}
+								  },
+								  "trunk_offset_y": {
+									"type": "minecraft:uniform",
+									"max_inclusive": 1,
+									"min_inclusive": 0
+								  }
+								}
+							  }
+							},
+							"placement": [
+								{
+								  "type": "minecraft:count",
+								  "count": 12
+								}
+							]
+						}
+					}
+				},
+				"placement": []
+			  }
+			]
+		  }
+}

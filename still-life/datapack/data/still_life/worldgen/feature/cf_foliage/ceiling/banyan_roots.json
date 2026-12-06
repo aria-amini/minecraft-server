@@ -1,0 +1,116 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:block_column",
+      "allowed_placement": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:air",
+          "minecraft:birch_leaves"
+        ]
+      },
+      "direction": "down",
+      "layers": [
+        {
+          "height": {
+            "type": "minecraft:weighted_list",
+            "distribution": [
+              {
+                "data": {
+                  "type": "minecraft:uniform",
+                  "max_inclusive": 3,
+                  "min_inclusive": 0
+                },
+                "weight": 2
+              },
+              {
+                "data": {
+                  "type": "minecraft:uniform",
+                  "max_inclusive": 6,
+                  "min_inclusive": 2
+                },
+                "weight": 3
+              }
+            ]
+          },
+          "provider": {
+            "type": "minecraft:weighted",
+            "entries": [
+              {
+                "data": {
+                  "id": "minecraft:mangrove_roots"
+                },
+                "weight": 4
+              }
+            ]
+          }
+        }
+      ],
+      "prioritize_tip": true
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 50
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 3,
+          "min": -3,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 5,
+          "min": -5,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 3,
+          "min": -3,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:environment_scan",
+        "allowed_search_condition": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:air",
+            "minecraft:dirt",
+            "minecraft:grass_block",
+            "minecraft:moss_block",
+            "minecraft:podzol",
+            "minecraft:mud",
+            "minecraft:birch_leaves"
+          ]
+        },
+        "direction_of_search": "up",
+        "max_steps": 12,
+        "target_condition": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:stripped_dark_oak_log",
+            "minecraft:stripped_dark_oak_wood"
+          ],
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    ]
+  }
+}

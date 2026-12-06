@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [
+    {
+      "type": "minecraft:alter_ground",
+      "provider": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "data": {
+              "id": "minecraft:rooted_dirt"
+            },
+            "weight": 4
+          },
+          {
+            "data": {
+              "id": "minecraft:coarse_dirt"
+            },
+            "weight": 4
+          }
+        ]
+      }
+    }
+  ],
+  "foliage_placer": {
+    "type": "minecraft:fancy_foliage_placer",
+    "height": 3,
+    "offset": 1,
+    "radius": 1
+  },
+  "foliage_provider": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:oak_leaves",
+          "properties": {
+            "distance": "7",
+            "persistent": "false",
+            "waterlogged": "false"
+          }
+        },
+        "weight": 0
+      },
+      {
+        "data": {
+          "id": "minecraft:pale_oak_leaves",
+          "properties": {
+            "distance": "7",
+            "persistent": "false",
+            "waterlogged": "false"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "minecraft:air"
+        },
+        "weight": 1
+      }
+    ]
+  },
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 0,
+    "upper_size": 2
+  },
+  "trunk_placer": {
+    "type": "minecraft:forking_trunk_placer",
+    "base_height": 0,
+    "height_rand_a": 2,
+    "height_rand_b": 1
+  },
+  "trunk_provider": {
+    "id": "minecraft:acacia_wood",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "below_trunk_provider": "minecraft:soil_beneath_tree"
+}

@@ -1,0 +1,169 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:disk",
+      "half_height": 3,
+      "radius": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 4,
+        "min_inclusive": 2
+      },
+      "state_provider": {
+        "type": "minecraft:rule_based",
+        "fallback": {
+          "id": "minecraft:mud"
+        },
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:deepslate",
+              "offset": [
+                0,
+                2,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:deepslate"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:stone",
+              "offset": [
+                0,
+                2,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:stone"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:blackstone"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:blackstone"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                0,
+                1
+              ]
+            },
+            "then": {
+              "id": "minecraft:blackstone"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                -1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "id": "minecraft:blackstone"
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                0,
+                -1
+              ]
+            },
+            "then": {
+              "id": "minecraft:blackstone"
+            }
+          }
+        ]
+      },
+      "target": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:deepslate",
+          "minecraft:obsidian",
+          "minecraft:blackstone",
+          "minecraft:stone"
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 10
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 10,
+          "min_inclusive": -10
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 10,
+          "min_inclusive": -10
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 10,
+          "min_inclusive": -10
+        },
+        "y": 0,
+        "z": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 10,
+          "min_inclusive": -10
+        }
+      }
+    ]
+  }
+}

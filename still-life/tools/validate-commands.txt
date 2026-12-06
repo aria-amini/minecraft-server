@@ -1,0 +1,13 @@
+# Console commands run by validate.sh over RCON, one per line.
+datapack list enabled
+# Generate real chunks (features, trees, surface rules) at several latitudes;
+# Still Life's climate bands run along z (seed 20261206: tropics near z=18000).
+forceload add -64 -64 63 63
+forceload add -64 -20064 63 -19937
+forceload add -64 -10064 63 -9937
+forceload add -64 7936 63 8063
+forceload add -64 17936 63 18063
+# Still Life's fixed-position "monolith" features.
+forceload add 19936 19936 20063 20063
+# Lithosphere-injected minecraft:sulfur_caves (seed 20261206: near -992 99 1040).
+forceload add -1056 976 -929 1103

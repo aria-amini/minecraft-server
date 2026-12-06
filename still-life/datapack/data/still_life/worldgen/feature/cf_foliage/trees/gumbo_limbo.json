@@ -1,0 +1,266 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:random_selector",
+        "features": [],
+        "default": {
+          "feature": {
+            "type": "minecraft:tree",
+            "decorators": [
+              {
+                "type": "minecraft:attached_to_leaves",
+                "block_provider": {
+                  "id": "minecraft:acacia_leaves",
+                  "properties": {
+                    "distance": "7",
+                    "persistent": "false",
+                    "waterlogged": "false"
+                  }
+                },
+                "directions": [
+                  "down"
+                ],
+                "exclusion_radius_xz": 0,
+                "exclusion_radius_y": 0,
+                "probability": 0.5,
+                "required_empty_blocks": 1
+              }
+            ],
+            "foliage_placer": {
+              "type": "minecraft:jungle_foliage_placer",
+              "height": 1,
+              "offset": 1,
+              "radius": 1
+            },
+            "foliage_provider": {
+              "id": "minecraft:acacia_leaves",
+              "properties": {
+                "distance": "7",
+                "persistent": "false",
+                "waterlogged": "false"
+              }
+            },
+            "ignore_vines": true,
+            "minimum_size": {
+              "type": "minecraft:two_layers_feature_size",
+              "limit": 1,
+              "lower_size": 0,
+              "upper_size": 2
+            },
+            "trunk_placer": {
+              "type": "minecraft:cherry_trunk_placer",
+              "base_height": 1,
+              "branch_count": {
+                "type": "minecraft:weighted_list",
+                "distribution": [
+                  {
+                    "data": 1,
+                    "weight": 3
+                  },
+                  {
+                    "data": 2,
+                    "weight": 4
+                  }
+                ]
+              },
+              "branch_end_offset_from_top": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 5,
+                "min_inclusive": 3
+              },
+              "branch_horizontal_length": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 4,
+                "min_inclusive": 2
+              },
+              "branch_start_offset_from_top": {
+                "max_inclusive": 0,
+                "min_inclusive": -2
+              },
+              "height_rand_a": 3,
+              "height_rand_b": 1
+            },
+            "trunk_provider": {
+              "id": "minecraft:stripped_jungle_log",
+              "properties": {
+                "axis": "y"
+              }
+            },
+            "below_trunk_provider": {
+              "type": "minecraft:rule_based",
+              "rules": [
+                {
+                  "if_true": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:cannot_replace_below_tree_trunk"
+                    }
+                  },
+                  "then": {
+                    "id": "minecraft:rooted_dirt"
+                  }
+                }
+              ]
+            }
+          },
+          "placement": [
+            {
+              "type": "minecraft:count",
+              "count": 1
+            },
+            {
+              "type": "minecraft:offset",
+              "x": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "y": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "z": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              }
+            },
+            {
+              "type": "minecraft:count",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "minecraft:random_selector",
+        "features": [],
+        "default": {
+          "feature": {
+            "type": "minecraft:tree",
+            "decorators": [],
+            "foliage_placer": {
+              "type": "minecraft:jungle_foliage_placer",
+              "height": 1,
+              "offset": 1,
+              "radius": 1
+            },
+            "foliage_provider": {
+              "id": "minecraft:acacia_leaves",
+              "properties": {
+                "distance": "7",
+                "persistent": "false",
+                "waterlogged": "false"
+              }
+            },
+            "ignore_vines": true,
+            "minimum_size": {
+              "type": "minecraft:two_layers_feature_size",
+              "limit": 1,
+              "lower_size": 0,
+              "upper_size": 2
+            },
+            "trunk_placer": {
+              "type": "minecraft:cherry_trunk_placer",
+              "base_height": 3,
+              "branch_count": {
+                "type": "minecraft:weighted_list",
+                "distribution": [
+                  {
+                    "data": 1,
+                    "weight": 3
+                  },
+                  {
+                    "data": 2,
+                    "weight": 4
+                  }
+                ]
+              },
+              "branch_end_offset_from_top": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 4,
+                "min_inclusive": 3
+              },
+              "branch_horizontal_length": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 4,
+                "min_inclusive": 2
+              },
+              "branch_start_offset_from_top": {
+                "max_inclusive": 0,
+                "min_inclusive": -2
+              },
+              "height_rand_a": 3,
+              "height_rand_b": 1
+            },
+            "trunk_provider": {
+              "id": "minecraft:stripped_jungle_log",
+              "properties": {
+                "axis": "y"
+              }
+            },
+            "below_trunk_provider": {
+              "type": "minecraft:rule_based",
+              "rules": [
+                {
+                  "if_true": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:cannot_replace_below_tree_trunk"
+                    }
+                  },
+                  "then": {
+                    "id": "minecraft:rooted_dirt"
+                  }
+                }
+              ]
+            }
+          },
+          "placement": [
+            {
+              "type": "minecraft:count",
+              "count": 1
+            },
+            {
+              "type": "minecraft:offset",
+              "x": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "y": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              },
+              "z": {
+                "type": "minecraft:trapezoid",
+                "max": 0,
+                "min": 0,
+                "plateau": 0
+              }
+            },
+            {
+              "type": "minecraft:count",
+              "count": 2
+            }
+          ]
+        }
+      },
+      "placement": []
+    }
+  ]
+}

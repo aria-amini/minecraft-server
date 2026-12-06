@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "still_life:pf_foliage/trees/gumbo_limbo",
+  "features": [
+    {
+      "chance": 0.25,
+      "feature": "still_life:pf_foliage/trees/balsa_small"
+    },
+    {
+      "chance": 0.15,
+      "feature": "still_life:pf_foliage/trees/balsa"
+    },
+    {
+      "chance": 0.4,
+      "feature": "still_life:pf_foliage/trees/gumbo_limbo"
+    },
+    {
+      "chance": 0.025,
+      "feature": "still_life:pf_foliage/trees/banyan"
+    },
+    {
+      "chance": 0.4,
+      "feature": "still_life:pf_foliage/bushes/oak_bush"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/bushes/oak_bush_big"
+    },
+    {
+      "chance": 0.4,
+      "feature": "still_life:pf_foliage/bushes/birch_bush_small"
+    },
+    {
+      "chance": 0.3,
+      "feature": "still_life:pf_foliage/bushes/birch_bush"
+    }
+  ]
+}

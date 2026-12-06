@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "still_life:pf_foliage/trees/brazil_nut",
+  "features": [
+    {
+      "chance": 0.25,
+      "feature": "still_life:pf_foliage/trees/brazil_nut"
+    },
+    {
+      "chance": 0.05,
+      "feature": "still_life:pf_foliage/trees/brazil_nut_small"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/trees/balsa"
+    },
+    {
+      "chance": 0.15,
+      "feature": "still_life:pf_foliage/bushes/azalea_bush_big"
+    },
+    {
+      "chance": 0.3,
+      "feature": "still_life:pf_foliage/bushes/oak_bush"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/bushes/azalea_bush"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/bushes/birch_bush_small"
+    },
+    {
+      "chance": 0.1,
+      "feature": "still_life:pf_foliage/bushes/birch_bush"
+    }
+  ]
+}

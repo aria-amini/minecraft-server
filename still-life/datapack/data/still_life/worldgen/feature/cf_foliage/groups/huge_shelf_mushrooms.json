@@ -1,0 +1,232 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:disk",
+      "half_height": 0,
+      "radius": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 4,
+        "min_inclusive": 1
+      },
+      "state_provider": {
+        "type": "minecraft:rule_based",
+        "fallback": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "minecraft:mushroom_stem",
+                "properties": {
+                  "down": "false",
+                  "east": "true",
+                  "north": "true",
+                  "south": "true",
+                  "up": "true",
+                  "west": "true"
+                }
+              },
+              "weight": 100
+            },
+            {
+              "data": {
+                "id": "minecraft:shroomlight"
+              },
+              "weight": 5
+            }
+          ]
+        },
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:mushroom_stem",
+                    "properties": {
+                      "down": "false",
+                      "east": "true",
+                      "north": "true",
+                      "south": "true",
+                      "up": "true",
+                      "west": "true"
+                    }
+                  },
+                  "weight": 100
+                },
+                {
+                  "data": {
+                    "id": "minecraft:shroomlight"
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "target": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:air",
+          "minecraft:cave_air"
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 100
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 5,
+          "min": -5,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 10,
+          "min_inclusive": -10
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 5,
+          "min": -5,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": 0,
+        "y": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 10,
+          "min_inclusive": -10
+        },
+        "z": 0
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:deepslate",
+                "minecraft:stone",
+                "minecraft:granite",
+                "minecraft:diorite",
+                "minecraft:tuff",
+                "minecraft:andesite",
+                "minecraft:basalt",
+                "minecraft:smooth_basalt",
+                "minecraft:blackstone",
+                "minecraft:calcite"
+              ],
+              "offset": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:deepslate",
+                "minecraft:stone",
+                "minecraft:granite",
+                "minecraft:diorite",
+                "minecraft:tuff",
+                "minecraft:andesite",
+                "minecraft:basalt",
+                "minecraft:smooth_basalt",
+                "minecraft:blackstone",
+                "minecraft:calcite"
+              ],
+              "offset": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:deepslate",
+                "minecraft:stone",
+                "minecraft:granite",
+                "minecraft:diorite",
+                "minecraft:tuff",
+                "minecraft:andesite",
+                "minecraft:basalt",
+                "minecraft:smooth_basalt",
+                "minecraft:blackstone",
+                "minecraft:calcite"
+              ],
+              "offset": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:deepslate",
+                "minecraft:stone",
+                "minecraft:granite",
+                "minecraft:diorite",
+                "minecraft:tuff",
+                "minecraft:andesite",
+                "minecraft:basalt",
+                "minecraft:smooth_basalt",
+                "minecraft:blackstone",
+                "minecraft:calcite"
+              ],
+              "offset": [
+                1,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "minecraft:environment_scan",
+        "allowed_search_condition": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:air"
+        },
+        "direction_of_search": "down",
+        "max_steps": 12,
+        "target_condition": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:air"
+          ],
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        }
+      }
+    ]
+  }
+}

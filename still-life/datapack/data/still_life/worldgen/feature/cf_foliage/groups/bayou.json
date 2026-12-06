@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "still_life:pf_foliage/trees/oak",
+  "features": [
+    {
+      "chance": 0.1,
+      "feature": "still_life:pf_foliage/bushes/birch_bush_small"
+    },
+    {
+      "chance": 0.1,
+      "feature": "still_life:pf_foliage/bushes/birch_bush"
+    },
+    {
+      "chance": 0.3,
+      "feature": "still_life:pf_foliage/trees/maple"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/trees/oak"
+    },
+    {
+      "chance": 0.1,
+      "feature": "still_life:pf_foliage/trees/live_oak"
+    },
+    {
+      "chance": 0.3,
+      "feature": "still_life:pf_foliage/bushes/azalea_bush"
+    },
+    {
+      "chance": 0.1,
+      "feature": "still_life:pf_foliage/bushes/blooming_azalea_bush"
+    }
+  ]
+}

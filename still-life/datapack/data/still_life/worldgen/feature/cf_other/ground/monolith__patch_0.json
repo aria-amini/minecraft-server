@@ -1,0 +1,402 @@
+{
+  "type": "minecraft:geode",
+  "blocks": {
+    "alternate_inner_layer_provider": {
+      "id": "minecraft:packed_ice"
+    },
+    "cannot_replace": "#still_life:monolith_cannot_replace",
+    "filling_provider": {
+      "id": "minecraft:cave_air"
+    },
+    "inner_layer_provider": {
+      "type": "minecraft:dual_noise",
+      "seed": 666,
+      "noise": {
+        "base_octave": -1,
+        "octave_count": 4,
+        "normalize": "legacy",
+        "amplitude_modifiers": [
+          0.2,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "scale": 1,
+      "variety": {
+        "min_inclusive": 1,
+        "max_inclusive": 1.75
+      },
+      "slow_noise": {
+        "base_octave": -4,
+        "octave_count": 5,
+        "normalize": "legacy",
+        "amplitude_modifiers": [
+          0.6,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "slow_scale": 1,
+      "states": [
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:gilded_blackstone"
+        },
+        {
+          "id": "minecraft:gilded_blackstone"
+        },
+        {
+          "id": "minecraft:raw_gold_block"
+        },
+        {
+          "id": "minecraft:gilded_blackstone"
+        },
+        {
+          "id": "minecraft:gilded_blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        },
+        {
+          "id": "minecraft:blackstone"
+        }
+      ]
+    },
+    "inner_placements": [
+      {
+        "id": "minecraft:cave_air"
+      }
+    ],
+    "invalid_blocks": "#still_life:monolith_invalid_blocks",
+    "middle_layer_provider": {
+      "type": "minecraft:dual_noise",
+      "seed": 666,
+      "noise": {
+        "base_octave": -2,
+        "octave_count": 4,
+        "normalize": "legacy",
+        "amplitude_modifiers": [
+          0.2,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "scale": 1,
+      "variety": {
+        "min_inclusive": 1,
+        "max_inclusive": 1.75
+      },
+      "slow_noise": {
+        "base_octave": -5,
+        "octave_count": 5,
+        "normalize": "legacy",
+        "amplitude_modifiers": [
+          0.6,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "slow_scale": 1,
+      "states": [
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:crying_obsidian"
+        },
+        {
+          "id": "minecraft:crying_obsidian"
+        },
+        {
+          "id": "minecraft:crying_obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:crying_obsidian"
+        },
+        {
+          "id": "minecraft:crying_obsidian"
+        },
+        {
+          "id": "minecraft:crying_obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        }
+      ]
+    },
+    "outer_layer_provider": {
+      "type": "minecraft:dual_noise",
+      "seed": 666,
+      "noise": {
+        "base_octave": -2,
+        "octave_count": 4,
+        "normalize": "legacy",
+        "amplitude_modifiers": [
+          0.2,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "scale": 1,
+      "variety": {
+        "min_inclusive": 1,
+        "max_inclusive": 1.75
+      },
+      "slow_noise": {
+        "base_octave": -5,
+        "octave_count": 5,
+        "normalize": "legacy",
+        "amplitude_modifiers": [
+          0.6,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "slow_scale": 1,
+      "states": [
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:crying_obsidian"
+        },
+        {
+          "id": "minecraft:purple_concrete"
+        },
+        {
+          "id": "minecraft:crying_obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        },
+        {
+          "id": "minecraft:obsidian"
+        }
+      ]
+    }
+  },
+  "crack": {
+    "base_crack_size": 2.0,
+    "crack_point_offset": 2,
+    "generate_crack_chance": 0.0
+  },
+  "invalid_blocks_threshold": 1,
+  "layers": {
+    "filling": 0.7,
+    "inner_layer": 1.5,
+    "middle_layer": 2.0,
+    "outer_layer": 3.0
+  },
+  "max_gen_offset": 16,
+  "min_gen_offset": -16,
+  "noise_multiplier": 0.02,
+  "placements_require_layer0_alternate": false,
+  "use_alternate_layer0_chance": 0.0,
+  "use_potential_placements_chance": 0.0
+}

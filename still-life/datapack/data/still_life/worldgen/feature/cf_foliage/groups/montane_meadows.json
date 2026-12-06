@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "still_life:pf_foliage/bushes/azalea_bush",
+  "features": [
+    {
+      "chance": 0.4,
+      "feature": "still_life:pf_foliage/bushes/birch_bush_small"
+    },
+    {
+      "chance": 0.4,
+      "feature": "still_life:pf_foliage/bushes/birch_bush"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/trees/spruce_small"
+    },
+    {
+      "chance": 0.6,
+      "feature": "still_life:pf_foliage/bushes/azalea_bush"
+    },
+    {
+      "chance": 0.1,
+      "feature": "still_life:pf_foliage/bushes/blooming_azalea_bush"
+    }
+  ]
+}
