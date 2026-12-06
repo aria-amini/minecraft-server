@@ -1,0 +1,8 @@
+# Shorter command set for the mod-jar variant (validate.sh jar ...).
+datapack list enabled
+execute positioned 0 64 -20000 run locate biome still_life:arctic_desert
+execute positioned 0 64 -7400 run locate biome still_life:temperate_rainforest
+locate biome still_life:temperate_beach
+locate biome still_life:pale_hollow
+forceload add -64 -64 63 63
+forceload add -64 -20064 63 -19937
