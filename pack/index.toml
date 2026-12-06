@@ -6,8 +6,28 @@ hash = "c21413617ea7fc297d0ae703c8138ba1a6c8f380dab123df3acf479eb1572471"
 preserve = true
 
 [[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "d3f2bc4d5d77f02ae3810f17429f1d2df1258ff415101c9e35650a57eacbc45d"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
+metafile = true
+
+[[files]]
 file = "mods/c2me-fabric.pw.toml"
 hash = "83605dc56161a8686aa18a75add65f97c7f2f8bb7132eedde0bb53eca0fc67c8"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "2d7010a930dfc1963611d271fecd79efb2171074ed3af75ad6c4d84225a1241f"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "edacd02397d1f2d1ab9a69e7acd366df5a74b15d8166373d7ad9a2437cdd18be"
 metafile = true
 
 [[files]]
@@ -18,6 +38,11 @@ metafile = true
 [[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "1aa14ecadb73cb1e3a6146c786e0a1b5cb0f3045bd35f928f59947ab84979fed"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "84d6a2b87db74408c8fd2fd15792bad981ffbab43e1ee96b79aabded2604141c"
 metafile = true
 
 [[files]]
@@ -46,6 +71,11 @@ hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
 metafile = true
 
 [[files]]
+file = "mods/krypton.pw.toml"
+hash = "d2270d83f52a100881039af3773e996e130f443d16686b1813d24c7d05df26f2"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
 metafile = true
@@ -56,6 +86,11 @@ hash = "94ab6e5087d2611affab953f3e7d368dcb860e99d6bcd4d360f7876101683ecf"
 metafile = true
 
 [[files]]
+file = "mods/moreculling.pw.toml"
+hash = "b02c935ed3d808fb6bc3a89acb8ebe261ed175b86b2542d88d8b2c19240fc2f8"
+metafile = true
+
+[[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "d8933d8214355ceb7022346c2fd97e08b2669271c9f8d4bc095f93426ceef4f7"
 metafile = true
@@ -63,6 +98,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "e182c5dd92d27dc3e065f7601fda08c3b0b8688c635acb4b187ee9b14c951d8b"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "43bdce478a1b421f2fe0718b2b5aea0624833340970c9621ff56ed00b0fc44c0"
 metafile = true
 
 [[files]]
