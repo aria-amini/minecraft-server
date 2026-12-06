@@ -1,0 +1,17 @@
+{
+  "minor_version": 1,
+  "general": {
+    "mod_enabled": true
+  },
+  "islands": {
+    "enabled": false
+  },
+  "biomes": {
+    "temperature_scale": 0.12,
+    "temperature_multiplier": 1.0,
+    "temperature_offset": 0.0,
+    "vegetation_scale": 0.12,
+    "vegetation_multiplier": 1.0,
+    "vegetation_offset": 0.0
+  }
+}

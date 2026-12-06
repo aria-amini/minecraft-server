@@ -6,6 +6,10 @@ hash = "4cf8ba5183f767a0da59432e919378f187917cad07ab77539c592a9b0f527518"
 preserve = true
 
 [[files]]
+file = "config/tectonic.json"
+hash = "34200f8846a1982469e5f4a7ef925e55846795ffbab9e730078eb444e3b50896"
+
+[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "d3f2bc4d5d77f02ae3810f17429f1d2df1258ff415101c9e35650a57eacbc45d"
 metafile = true
@@ -66,6 +70,11 @@ hash = "e97a1cf066b58748c2a4266b97fd3d8a71a2e01a9ea672d31dbdcbb2595ce395"
 metafile = true
 
 [[files]]
+file = "mods/geophilic.pw.toml"
+hash = "a25c9bea00a19293f8b2c5958dea71e60fbe6db7800693862c3e8f624750f4b6"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
 metafile = true
@@ -91,8 +100,18 @@ hash = "94ab6e5087d2611affab953f3e7d368dcb860e99d6bcd4d360f7876101683ecf"
 metafile = true
 
 [[files]]
+file = "mods/modmenu.pw.toml"
+hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
+metafile = true
+
+[[files]]
 file = "mods/moreculling.pw.toml"
 hash = "b02c935ed3d808fb6bc3a89acb8ebe261ed175b86b2542d88d8b2c19240fc2f8"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "aa73c5c61a2e26d7c8aeafca23504f4e34e9d34238fffe4613b6f314dfd35776"
 metafile = true
 
 [[files]]
@@ -118,11 +137,6 @@ metafile = true
 [[files]]
 file = "mods/tectonic.pw.toml"
 hash = "37f7d74ac4334f6d8765cf4267a0a21ed7528cb56253abe0c5d5fdf6ab83ebbc"
-metafile = true
-
-[[files]]
-file = "mods/terralith.pw.toml"
-hash = "11753ff4740122b98d7b0aae3eccda9a4ff289c23448c7abfd0c8dbc425b10c7"
 metafile = true
 
 [[files]]
