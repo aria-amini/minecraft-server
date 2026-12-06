@@ -12,7 +12,7 @@ services:
       # Versions and server-side mods come from the pack (built by CI).
       TYPE: MODRINTH
       MODRINTH_MODPACK: https://github.com/aria-amini/minecraft-server/releases/download/latest/clubhouse-discord-minecraft.mrpack
-      MEMORY: 8G
+      MEMORY: 6G # testing VM: ~10 GB free alongside other services
       JVM_XX_OPTS: -XX:+UseZGC
       MOTD: Aria's Server
       DIFFICULTY: hard
