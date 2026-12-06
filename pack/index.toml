@@ -57,7 +57,7 @@ metafile = true
 
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
-hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
+hash = "677e9275e617e51c121481757f0d3a001027e65df35c436dbc0886d6568047a7"
 metafile = true
 
 [[files]]
@@ -136,7 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/turbo-for-distant-horizons.pw.toml"
-hash = "975c714c538f87ed522b887453c48c855e3f2a84b292dfbd2f13637ead6982a4"
+hash = "05461398646d7dcebbe77e20aafff979334698f3065dafb02fe2f358d5e3f322"
 metafile = true
 
 [[files]]
