@@ -7,7 +7,7 @@ rivers.
 
 1. Install [Prism Launcher](https://prismlauncher.org) and sign in.
 2. Download
-   **[`Arias-Server-prism.zip`](../../releases/download/latest/Arias-Server-prism.zip)**
+   **[`clubhouse-discord-minecraft.zip`](../../releases/download/latest/clubhouse-discord-minecraft.zip)**
    and drag it onto Prism.
 3. Launch. The first launch downloads the mods (about a minute).
 4. **Multiplayer → Add Server** with the address from Discord.
@@ -20,7 +20,7 @@ Settings → Shader Packs** and pick `complementary-reimagined.zip`, or turn
 shaders off.
 
 Using the Modrinth App? Import the
-[`.mrpack`](../../releases/download/latest/Arias-Server.mrpack) instead
+[`.mrpack`](../../releases/download/latest/clubhouse-discord-minecraft.mrpack) instead
 (no auto-updates).
 
 ## Operate
@@ -38,7 +38,7 @@ mise run server:console          # whitelist add / op
 ```
 
 Change the pack in a PR and bump `version` in `pack/pack.toml`. CI builds
-the downloads on the PR (Actions → run → Artifacts → `Arias-Server-prism.zip`) so you can
+the downloads on the PR (Actions → run → Artifacts → `clubhouse-discord-minecraft.zip`) so you can
 test them in Prism before merging. Merging publishes `latest`, which friends
 and the server install from, plus a `v<version>` release for the record.
 To roll back, revert the merge.

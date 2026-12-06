@@ -49,7 +49,7 @@ jobs:
         env:
           HEAD_REF: ${{ github.head_ref }}
         run: |
-          sed -i "s|/main/pack/pack.toml|/$HEAD_REF/pack/pack.toml|; s|^name=.*|name=Aria's Server (test: $HEAD_REF)|" client/instance.cfg
+          sed -i "s|/main/pack/pack.toml|/$HEAD_REF/pack/pack.toml|; s|^name=.*|name=Clubhouse Server (Aria, test: $HEAD_REF)|" client/instance.cfg
           grep -E '^(name|PreLaunchCommand)=' client/instance.cfg
 
       - name: Build downloads
@@ -65,17 +65,17 @@ jobs:
           EOF
           mkdir -p dist client/minecraft
           curl -fsSLo client/minecraft/packwiz-installer-bootstrap.jar "$BOOTSTRAP_URL"
-          (cd client && zip -r ../dist/Arias-Server-prism.zip .)
-          (cd pack && packwiz modrinth export --output ../dist/Arias-Server.mrpack)
+          (cd client && zip -r ../dist/clubhouse-discord-minecraft.zip .)
+          (cd pack && packwiz modrinth export --output ../dist/clubhouse-discord-minecraft.mrpack)
 
       # Unzipped, so testers download each file as-is from the run page.
       - uses: actions/upload-artifact@v7
         with:
-          path: dist/Arias-Server-prism.zip
+          path: dist/clubhouse-discord-minecraft.zip
           archive: false
       - uses: actions/upload-artifact@v7
         with:
-          path: dist/Arias-Server.mrpack
+          path: dist/clubhouse-discord-minecraft.mrpack
           archive: false
 
       - name: Publish releases
@@ -91,3 +91,7 @@ jobs:
           gh release view latest >/dev/null 2>&1 ||
             gh release create latest --title Latest --notes "Always the current pack."
           gh release upload latest dist/* --clobber
+          # Drop files a rename left behind, so "latest" holds only current ones.
+          for asset in $(gh release view latest --json assets --jq '.assets[].name'); do
+            [ -e "dist/$asset" ] || gh release delete-asset latest "$asset" --yes
+          done

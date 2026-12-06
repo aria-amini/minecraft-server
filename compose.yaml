@@ -11,7 +11,7 @@ services:
       EULA: "TRUE"
       # Versions and server-side mods come from the pack (built by CI).
       TYPE: MODRINTH
-      MODRINTH_MODPACK: https://github.com/aria-amini/minecraft-server/releases/download/latest/Arias-Server.mrpack
+      MODRINTH_MODPACK: https://github.com/aria-amini/minecraft-server/releases/download/latest/clubhouse-discord-minecraft.mrpack
       MEMORY: 8G
       JVM_XX_OPTS: -XX:+UseZGC
       MOTD: Aria's Server
