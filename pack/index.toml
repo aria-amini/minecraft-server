@@ -154,6 +154,11 @@ hash = "b9b1d12dd9cea4bc031dae43762fc0f2320b9fd2185efc2ef021d925eab21ad5"
 preserve = true
 
 [[files]]
+file = "servers.dat"
+hash = "c5441641702b7c4d0b79c8162b909604e89439abe9778182d00b3f27a5502dba"
+preserve = true
+
+[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "dfd7c3870ec55ff4d4601e6ef6e88f8d2c1937ecfcb94be09d236a4172fc5d4b"
 metafile = true
