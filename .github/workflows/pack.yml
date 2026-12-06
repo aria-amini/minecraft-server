@@ -68,10 +68,15 @@ jobs:
           (cd client && zip -r ../dist/Arias-Server-prism.zip .)
           (cd pack && packwiz modrinth export --output ../dist/Arias-Server.mrpack)
 
+      # Unzipped, so testers download each file as-is from the run page.
       - uses: actions/upload-artifact@v7
         with:
-          name: downloads
-          path: dist/
+          path: dist/Arias-Server-prism.zip
+          archive: false
+      - uses: actions/upload-artifact@v7
+        with:
+          path: dist/Arias-Server.mrpack
+          archive: false
 
       - name: Publish releases
         if: github.ref == 'refs/heads/main'

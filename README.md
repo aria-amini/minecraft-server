@@ -38,7 +38,7 @@ mise run server:console          # whitelist add / op
 ```
 
 Change the pack in a PR and bump `version` in `pack/pack.toml`. CI builds
-the downloads on the PR (Actions → run → `downloads` artifact) so you can
+the downloads on the PR (Actions → run → Artifacts → `Arias-Server-prism.zip`) so you can
 test them in Prism before merging. Merging publishes `latest`, which friends
 and the server install from, plus a `v<version>` release for the record.
 To roll back, revert the merge.
