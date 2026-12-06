@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/bluemap/core.conf"
+hash = "938532ad19ec2578af39cd260e343ca9f0c6d4b694c693f2e1d0b54917a08b0c"
+
+[[files]]
 file = "config/iris.properties"
 hash = "4cf8ba5183f767a0da59432e919378f187917cad07ab77539c592a9b0f527518"
 preserve = true
@@ -13,6 +17,11 @@ metafile = true
 [[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
+metafile = true
+
+[[files]]
+file = "mods/bluemap.pw.toml"
+hash = "e676eb1f9aca5704d4c9e500a92b55816cdb99000df65397c666d19ee7e66653"
 metafile = true
 
 [[files]]

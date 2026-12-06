@@ -44,3 +44,8 @@ and the server install from, plus a `v<version>` release for the record.
 To roll back, revert the merge.
 
 Backups: `backups/`, every 6 h, kept 7 days.
+
+Web map: BlueMap serves a 3D map on port 8100 inside the server container. A
+second playit tunnel (TCP, local 127.0.0.1:8100) makes it public; the agent
+shares the server's network, so no port needs publishing. Pre-generate with
+`chunky` (in `server:console`) to map land nobody has explored yet.
