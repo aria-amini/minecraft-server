@@ -1,12 +1,12 @@
 name = "Clubhouse Server (Aria)"
 author = "aria-amini"
-version = "0.2.1"
+version = "0.2.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0985235e3d0b252b7945b82b4c7e6d2df8dbeec322e20295b04f733dbd76816e"
+hash = "f32d5a379fcc189cf25f3f96db19b8fd4ab22d8384a444fc9dc2cbd46ef6567e"
 
 [versions]
 fabric = "0.20.1"
