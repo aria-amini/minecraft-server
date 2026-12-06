@@ -33,7 +33,10 @@ run = [
 
 [tasks."server:update"]
 description = "Pull the repo and restart the server with new mods"
-run = ["git pull --ff-only", "docker compose up -d --force-recreate"]
+run = [
+  "git pull --ff-only",
+  "PACK_TAG=v$(sed -n 's/^version = \"\\(.*\\)\"/\\1/p' pack/pack.toml) docker compose up -d --force-recreate",
+]
 
 [tasks."server:console"]
 description = "Server console (whitelist add <name>, op <name>)"
