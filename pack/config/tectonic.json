@@ -3,6 +3,9 @@
   "general": {
     "mod_enabled": true
   },
+  "continents": {
+    "ocean_offset": -0.5
+  },
   "islands": {
     "enabled": false
   },

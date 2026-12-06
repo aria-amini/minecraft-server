@@ -7,7 +7,7 @@ preserve = true
 
 [[files]]
 file = "config/tectonic.json"
-hash = "34200f8846a1982469e5f4a7ef925e55846795ffbab9e730078eb444e3b50896"
+hash = "b6eda37cc5a3e12ddb47424c15ee25ac750aa93aad3c5d27f69643787ac2e48c"
 
 [[files]]
 file = "mods/alternate-current.pw.toml"
