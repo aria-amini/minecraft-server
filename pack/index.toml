@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/iris.properties"
-hash = "18e175959d8fbd7174ebf60def1c58bd80758b0030e637ece3a850f03e0c17dc"
+hash = "4cf8ba5183f767a0da59432e919378f187917cad07ab77539c592a9b0f527518"
 preserve = true
 
 [[files]]
@@ -138,4 +138,9 @@ metafile = true
 [[files]]
 file = "shaderpacks/photon.pw.toml"
 hash = "78ce820679c2877b172c0c2ecdf0b89bdef5e4c784e070c0df9773e19ecbdf95"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas.pw.toml"
+hash = "442c9afb119e08f422c998ff06c23678bccccdc32f214c8eca520fe3dc9cce92"
 metafile = true
