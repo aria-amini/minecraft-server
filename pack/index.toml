@@ -31,13 +31,8 @@ hash = "edacd02397d1f2d1ab9a69e7acd366df5a74b15d8166373d7ad9a2437cdd18be"
 metafile = true
 
 [[files]]
-file = "mods/distant-horizons-seedgen.pw.toml"
-hash = "21a4f66f75cc2971685ee0980bea52bf798d88b608b766f66f853d087f9c2d1b"
-metafile = true
-
-[[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "1aa14ecadb73cb1e3a6146c786e0a1b5cb0f3045bd35f928f59947ab84979fed"
+hash = "df5b2fefddb879a2bc73dd03c9e8d460f864ff9ab4a1a68c3fd0f88c21e98530"
 metafile = true
 
 [[files]]
@@ -58,6 +53,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
 metafile = true
 
 [[files]]
@@ -118,6 +118,11 @@ metafile = true
 [[files]]
 file = "mods/terralith.pw.toml"
 hash = "11753ff4740122b98d7b0aae3eccda9a4ff289c23448c7abfd0c8dbc425b10c7"
+metafile = true
+
+[[files]]
+file = "mods/turbo-for-distant-horizons.pw.toml"
+hash = "975c714c538f87ed522b887453c48c855e3f2a84b292dfbd2f13637ead6982a4"
 metafile = true
 
 [[files]]

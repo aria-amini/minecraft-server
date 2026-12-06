@@ -1,6 +1,7 @@
 name = "Distant Horizons"
 filename = "DistantHorizons-3.4.0-26.3-fabric-neoforge.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/uCdwusMi/versions/76CRwgQe/DistantHorizons-3.4.0-26.3-fabric-neoforge.jar"
