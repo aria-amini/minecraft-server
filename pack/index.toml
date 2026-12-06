@@ -6,10 +6,6 @@ hash = "4cf8ba5183f767a0da59432e919378f187917cad07ab77539c592a9b0f527518"
 preserve = true
 
 [[files]]
-file = "config/tectonic.json"
-hash = "b6eda37cc5a3e12ddb47424c15ee25ac750aa93aad3c5d27f69643787ac2e48c"
-
-[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "d3f2bc4d5d77f02ae3810f17429f1d2df1258ff415101c9e35650a57eacbc45d"
 metafile = true
@@ -70,11 +66,6 @@ hash = "e97a1cf066b58748c2a4266b97fd3d8a71a2e01a9ea672d31dbdcbb2595ce395"
 metafile = true
 
 [[files]]
-file = "mods/geophilic.pw.toml"
-hash = "a25c9bea00a19293f8b2c5958dea71e60fbe6db7800693862c3e8f624750f4b6"
-metafile = true
-
-[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
 metafile = true
@@ -92,6 +83,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
+metafile = true
+
+[[files]]
+file = "mods/lithosphere.pw.toml"
+hash = "3c1c320f3f64f85c3c7f9575bbbed68d2b5a74ba84437597ebc738da973687e3"
 metafile = true
 
 [[files]]
@@ -130,13 +126,12 @@ hash = "43bdce478a1b421f2fe0718b2b5aea0624833340970c9621ff56ed00b0fc44c0"
 metafile = true
 
 [[files]]
-file = "mods/streams-reflowing.pw.toml"
-hash = "e1b2e809498088f7921d7d92a730ece3c10073fbd0d439d1818d4d9aec4c864a"
-metafile = true
+file = "mods/still-life-26.3-port.jar"
+hash = "2dcda7e48a23e4e1edc7604bb63cb5b69c04ee692b84bc85d08c436cc16a60b4"
 
 [[files]]
-file = "mods/tectonic.pw.toml"
-hash = "37f7d74ac4334f6d8765cf4267a0a21ed7528cb56253abe0c5d5fdf6ab83ebbc"
+file = "mods/streams-reflowing.pw.toml"
+hash = "e1b2e809498088f7921d7d92a730ece3c10073fbd0d439d1818d4d9aec4c864a"
 metafile = true
 
 [[files]]

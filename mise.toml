@@ -24,6 +24,13 @@ done
 packwiz refresh
 '''
 
+[tasks."still-life:build"]
+description = "Build the Still Life port jar into pack/mods (then pack:refresh)"
+run = [
+  "python3 -I still-life/tools/build.py --pack still-life/datapack --dist still-life/dist",
+  "cp still-life/dist/still-life-26.3-port.jar pack/mods/",
+]
+
 [tasks."server:update"]
 description = "Pull the repo and restart the server with new mods"
 run = ["git pull --ff-only", "docker compose up -d --force-recreate"]

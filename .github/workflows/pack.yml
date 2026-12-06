@@ -26,6 +26,17 @@ jobs:
       # Installs the exact tool versions pinned in mise.toml.
       - uses: jdx/mise-action@v5
 
+      # The jar in pack/mods is built from still-life/; compare entries and
+      # CRCs rather than bytes, since deflate output varies across zlib builds.
+      - name: Check the Still Life jar matches its source
+        run: |
+          committed=$(mktemp)
+          cp pack/mods/still-life-26.3-port.jar "$committed"
+          mise run still-life:build
+          diff <(unzip -v "$committed" | awk 'NR>3 {print $7, $8}') \
+               <(unzip -v pack/mods/still-life-26.3-port.jar | awk 'NR>3 {print $7, $8}') ||
+            { echo "::error::Run 'mise run still-life:build' and commit the jar"; exit 1; }
+
       - name: Check pack/ is refreshed
         run: mise run pack:refresh && git diff --exit-code
 
