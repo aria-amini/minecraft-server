@@ -1,0 +1,201 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:tree",
+      "decorators": [
+        {
+          "type": "minecraft:attached_to_leaves",
+          "block_provider": {
+            "type": "minecraft:randomized_int",
+            "property": "age",
+            "source": {
+              "id": "minecraft:mangrove_propagule",
+              "properties": {
+                "age": "0",
+                "hanging": "true",
+                "stage": "0",
+                "waterlogged": "false"
+              }
+            },
+            "values": {
+              "type": "minecraft:uniform",
+              "max_inclusive": 4,
+              "min_inclusive": 0
+            }
+          },
+          "directions": [
+            "down"
+          ],
+          "exclusion_radius_xz": 1,
+          "exclusion_radius_y": 0,
+          "probability": 0.14,
+          "required_empty_blocks": 2
+        },
+        {
+          "type": "minecraft:beehive",
+          "probability": 0.01
+        }
+      ],
+      "foliage_placer": {
+        "type": "minecraft:fancy_foliage_placer",
+        "height": 3,
+        "offset": 1,
+        "radius": 3
+      },
+      "foliage_provider": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "data": {
+              "id": "minecraft:mangrove_leaves",
+              "properties": {
+                "distance": "7",
+                "persistent": "false",
+                "waterlogged": "false"
+              }
+            },
+            "weight": 50
+          },
+          {
+            "data": {
+              "id": "minecraft:air"
+            },
+            "weight": 15
+          }
+        ]
+      },
+      "ignore_vines": true,
+      "minimum_size": {
+        "type": "minecraft:two_layers_feature_size",
+        "limit": 2,
+        "lower_size": 0,
+        "upper_size": 0
+      },
+      "root_placer": {
+        "type": "minecraft:mangrove_root_placer",
+        "above_root_placement": {
+          "above_root_placement_chance": 0.0,
+          "above_root_provider": {
+            "id": "minecraft:moss_carpet"
+          }
+        },
+        "mangrove_root_placement": {
+          "can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+          "max_root_length": 15,
+          "max_root_width": 10,
+          "muddy_roots_in": [
+            "minecraft:mud",
+            "minecraft:muddy_mangrove_roots"
+          ],
+          "muddy_roots_provider": {
+            "id": "minecraft:muddy_mangrove_roots",
+            "properties": {
+              "axis": "y"
+            }
+          },
+          "random_skew_chance": 0.5
+        },
+        "root_provider": {
+          "id": "minecraft:mangrove_roots",
+          "properties": {
+            "waterlogged": "false"
+          }
+        },
+        "trunk_offset_y": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 4,
+          "min_inclusive": 2
+        }
+      },
+      "trunk_placer": {
+        "type": "minecraft:cherry_trunk_placer",
+        "base_height": 1,
+        "branch_count": {
+          "type": "minecraft:weighted_list",
+          "distribution": [
+            {
+              "data": 1,
+              "weight": 1
+            },
+            {
+              "data": 2,
+              "weight": 1
+            }
+          ]
+        },
+        "branch_end_offset_from_top": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 3,
+          "min_inclusive": 0
+        },
+        "branch_horizontal_length": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 3,
+          "min_inclusive": 2
+        },
+        "branch_start_offset_from_top": {
+          "max_inclusive": 0,
+          "min_inclusive": -2
+        },
+        "height_rand_a": 2,
+        "height_rand_b": 2
+      },
+      "trunk_provider": {
+        "id": "minecraft:stripped_spruce_log",
+        "properties": {
+          "axis": "y"
+        }
+      },
+      "below_trunk_provider": {
+        "type": "minecraft:rule_based",
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:matching_block_tag",
+                "tag": "minecraft:cannot_replace_below_tree_trunk"
+              }
+            },
+            "then": {
+              "id": "minecraft:mangrove_roots"
+            }
+          }
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 1
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 0,
+          "min": 0,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 0,
+          "min": 0,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 0,
+          "min": 0,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:count",
+        "count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:disk",
+  "half_height": 1,
+  "radius": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 5,
+    "min_inclusive": 2
+  },
+  "state_provider": {
+    "type": "minecraft:rule_based",
+    "fallback": {
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "data": {
+            "id": "minecraft:mud"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "id": "minecraft:podzol"
+          },
+          "weight": 0
+        }
+      ]
+    },
+    "rules": [
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:air",
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "then": {
+          "id": "minecraft:packed_mud"
+        }
+      }
+    ]
+  },
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:coarse_dirt",
+      "minecraft:dirt",
+      "minecraft:grass_block"
+    ]
+  }
+}

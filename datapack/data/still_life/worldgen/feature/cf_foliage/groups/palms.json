@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "still_life:pf_foliage/trees/palm_crown",
+  "features": [
+    {
+      "chance": 0.5,
+      "feature": "still_life:pf_foliage/trees/palm_trunk"
+    }
+  ]
+}

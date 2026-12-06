@@ -1,0 +1,160 @@
+{
+  "type": "minecraft:disk",
+  "half_height": 1,
+  "radius": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 7,
+    "min_inclusive": 5
+  },
+  "state_provider": {
+    "type": "minecraft:rule_based",
+    "fallback": {
+      "id": "minecraft:calcite"
+    },
+    "rules": [
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:water",
+            "minecraft:seagrass",
+            "minecraft:tall_seagrass"
+          ],
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "then": {
+          "id": "minecraft:water"
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:water",
+            "minecraft:calcite",
+            "minecraft:seagrass",
+            "minecraft:tall_seagrass"
+          ],
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "then": {
+          "id": "minecraft:water"
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:water",
+            "minecraft:seagrass",
+            "minecraft:tall_seagrass"
+          ],
+          "offset": [
+            0,
+            -1,
+            1
+          ]
+        },
+        "then": {
+          "id": "minecraft:water"
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:water",
+            "minecraft:seagrass",
+            "minecraft:tall_seagrass"
+          ],
+          "offset": [
+            0,
+            -1,
+            -1
+          ]
+        },
+        "then": {
+          "id": "minecraft:water"
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:water",
+            "minecraft:seagrass",
+            "minecraft:tall_seagrass"
+          ],
+          "offset": [
+            1,
+            -1,
+            0
+          ]
+        },
+        "then": {
+          "id": "minecraft:water"
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:water",
+            "minecraft:seagrass",
+            "minecraft:tall_seagrass"
+          ],
+          "offset": [
+            -1,
+            -1,
+            0
+          ]
+        },
+        "then": {
+          "id": "minecraft:water"
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:water",
+          "offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        "then": {
+          "id": "minecraft:calcite"
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:air",
+          "offset": [
+            0,
+            1,
+            0
+          ]
+        },
+        "then": {
+          "id": "minecraft:calcite"
+        }
+      }
+    ]
+  },
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:water"
+    ]
+  }
+}

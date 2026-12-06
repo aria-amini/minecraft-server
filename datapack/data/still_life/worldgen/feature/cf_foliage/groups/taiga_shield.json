@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "still_life:pf_foliage/trees/spruce_sparse",
+  "features": [
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/trees/spruce"
+    },
+    {
+      "chance": 0.075,
+      "feature": "still_life:pf_foliage/trees/spruce_large_noise"
+    },
+    {
+      "chance": 0.15,
+      "feature": "still_life:pf_foliage/trees/spruce_large"
+    },
+    {
+      "chance": 0.06,
+      "feature": "still_life:pf_foliage/trees/spruce_dead"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/bushes/oak_bush"
+    },
+    {
+      "chance": 0.3,
+      "feature": "still_life:pf_foliage/bushes/birch_bush_small"
+    },
+    {
+      "chance": 0.2,
+      "feature": "still_life:pf_foliage/bushes/birch_bush"
+    }
+  ]
+}

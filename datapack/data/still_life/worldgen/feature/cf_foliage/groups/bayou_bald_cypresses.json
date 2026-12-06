@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "still_life:pf_foliage/trees/bald_cypress",
+  "features": [
+    {
+      "chance": 0.6,
+      "feature": "still_life:pf_foliage/trees/bald_cypress"
+    },
+    {
+      "chance": 0.0,
+      "feature": "still_life:pf_foliage/trees/willow_dead"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:random_selector",
+      "features": [],
+      "default": {
+        "feature": {
+          "type": "minecraft:random_selector",
+          "features": [],
+          "default": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "to_place": {
+                "type": "minecraft:weighted",
+                "entries": [
+                  {
+                    "data": {
+                      "id": "minecraft:tall_dry_grass"
+                    },
+                    "weight": 5
+                  },
+                  {
+                    "data": {
+                      "id": "minecraft:short_dry_grass"
+                    },
+                    "weight": 6
+                  }
+                ]
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:count",
+                "count": 60
+              },
+              {
+                "type": "minecraft:offset",
+                "x": {
+                  "type": "minecraft:trapezoid",
+                  "max": 2,
+                  "min": -2,
+                  "plateau": 0
+                },
+                "y": {
+                  "type": "minecraft:trapezoid",
+                  "max": 3,
+                  "min": -3,
+                  "plateau": 0
+                },
+                "z": {
+                  "type": "minecraft:trapezoid",
+                  "max": 2,
+                  "min": -2,
+                  "plateau": 0
+                }
+              },
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": [
+                        "minecraft:coarse_dirt",
+                        "minecraft:grass_block",
+                        "minecraft:sand",
+                        "minecraft:red_sand",
+                        "minecraft:packed_mud"
+                      ],
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": 4
+          },
+          {
+            "type": "minecraft:offset",
+            "x": {
+              "type": "minecraft:uniform",
+              "max_inclusive": 10,
+              "min_inclusive": -10
+            },
+            "y": {
+              "type": "minecraft:trapezoid",
+              "max": 3,
+              "min": -3,
+              "plateau": 0
+            },
+            "z": {
+              "type": "minecraft:uniform",
+              "max_inclusive": 10,
+              "min_inclusive": -10
+            }
+          },
+          {
+            "type": "minecraft:offset",
+            "x": {
+              "type": "minecraft:uniform",
+              "max_inclusive": 10,
+              "min_inclusive": -10
+            },
+            "y": 0,
+            "z": {
+              "type": "minecraft:uniform",
+              "max_inclusive": 10,
+              "min_inclusive": -10
+            }
+          }
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 1
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 1,
+          "min": -1,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 0,
+          "min": 0,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 1,
+          "min": -1,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:coarse_dirt",
+                "minecraft:grass_block",
+                "minecraft:packed_mud"
+              ],
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

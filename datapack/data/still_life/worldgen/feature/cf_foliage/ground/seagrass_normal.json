@@ -1,0 +1,318 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:simple_random_selector",
+      "features": [
+        {
+          "feature": {
+            "type": "minecraft:random_selector",
+            "features": [],
+            "default": {
+              "feature": {
+                "type": "minecraft:weighted_random_selector",
+                "features": [
+                  {
+                    "data": {
+                      "feature": {
+                        "type": "minecraft:simple_block",
+                        "to_place": {
+                          "id": "minecraft:tall_seagrass",
+                          "properties": {
+                            "half": "lower"
+                          }
+                        }
+                      },
+                      "placement": [
+                        {
+                          "type": "minecraft:block_predicate_filter",
+                          "predicate": {
+                            "type": "minecraft:matching_blocks",
+                            "blocks": "minecraft:water",
+                            "offset": [
+                              0,
+                              1,
+                              0
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "weight": 500
+                  },
+                  {
+                    "data": {
+                      "feature": {
+                        "type": "minecraft:simple_block",
+                        "to_place": {
+                          "id": "minecraft:seagrass"
+                        }
+                      },
+                      "placement": []
+                    },
+                    "weight": 500
+                  }
+                ]
+              },
+              "placement": [
+                {
+                  "type": "minecraft:offset",
+                  "x": {
+                    "type": "minecraft:trapezoid",
+                    "max": 7,
+                    "min": -7,
+                    "plateau": 0
+                  },
+                  "y": 0,
+                  "z": {
+                    "type": "minecraft:trapezoid",
+                    "max": 7,
+                    "min": -7,
+                    "plateau": 0
+                  }
+                },
+                {
+                  "type": "minecraft:heightmap",
+                  "heightmap": "OCEAN_FLOOR"
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:water"
+                  }
+                }
+              ]
+            }
+          },
+          "placement": []
+        },
+        {
+          "feature": {
+            "type": "minecraft:random_selector",
+            "features": [],
+            "default": {
+              "feature": {
+                "type": "minecraft:weighted_random_selector",
+                "features": [
+                  {
+                    "data": {
+                      "feature": {
+                        "type": "minecraft:simple_block",
+                        "to_place": {
+                          "id": "minecraft:tall_seagrass",
+                          "properties": {
+                            "half": "lower"
+                          }
+                        }
+                      },
+                      "placement": [
+                        {
+                          "type": "minecraft:block_predicate_filter",
+                          "predicate": {
+                            "type": "minecraft:matching_blocks",
+                            "blocks": "minecraft:water",
+                            "offset": [
+                              0,
+                              1,
+                              0
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "weight": 200
+                  },
+                  {
+                    "data": {
+                      "feature": {
+                        "type": "minecraft:simple_block",
+                        "to_place": {
+                          "id": "minecraft:seagrass"
+                        }
+                      },
+                      "placement": []
+                    },
+                    "weight": 800
+                  }
+                ]
+              },
+              "placement": [
+                {
+                  "type": "minecraft:offset",
+                  "x": {
+                    "type": "minecraft:trapezoid",
+                    "max": 7,
+                    "min": -7,
+                    "plateau": 0
+                  },
+                  "y": 0,
+                  "z": {
+                    "type": "minecraft:trapezoid",
+                    "max": 7,
+                    "min": -7,
+                    "plateau": 0
+                  }
+                },
+                {
+                  "type": "minecraft:heightmap",
+                  "heightmap": "OCEAN_FLOOR"
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:water"
+                  }
+                }
+              ]
+            }
+          },
+          "placement": []
+        },
+        {
+          "feature": {
+            "type": "minecraft:random_selector",
+            "features": [],
+            "default": {
+              "feature": {
+                "type": "minecraft:weighted_random_selector",
+                "features": [
+                  {
+                    "data": {
+                      "feature": {
+                        "type": "minecraft:simple_block",
+                        "to_place": {
+                          "id": "minecraft:seagrass"
+                        }
+                      },
+                      "placement": []
+                    },
+                    "weight": 1000
+                  }
+                ]
+              },
+              "placement": [
+                {
+                  "type": "minecraft:offset",
+                  "x": {
+                    "type": "minecraft:trapezoid",
+                    "max": 7,
+                    "min": -7,
+                    "plateau": 0
+                  },
+                  "y": 0,
+                  "z": {
+                    "type": "minecraft:trapezoid",
+                    "max": 7,
+                    "min": -7,
+                    "plateau": 0
+                  }
+                },
+                {
+                  "type": "minecraft:heightmap",
+                  "heightmap": "OCEAN_FLOOR"
+                },
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:water"
+                  }
+                }
+              ]
+            }
+          },
+          "placement": []
+        }
+      ]
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 32
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 4,
+          "min": -4,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 3,
+          "min": -3,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 4,
+          "min": -4,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:environment_scan",
+        "allowed_search_condition": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:water"
+        },
+        "direction_of_search": "down",
+        "max_steps": 12,
+        "target_condition": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:coarse_dirt",
+            "minecraft:sand",
+            "minecraft:sandstone",
+            "minecraft:packed_mud",
+            "minecraft:mud",
+            "minecraft:dirt",
+            "minecraft:gravel",
+            "minecraft:podzol",
+            "minecraft:moss_block",
+            "minecraft:stone",
+            "minecraft:andesite",
+            "minecraft:deepslate",
+            "minecraft:granite",
+            "minecraft:diorite",
+            "minecraft:terracotta",
+            "minecraft:cyan_terracotta",
+            "minecraft:white_terracotta",
+            "minecraft:light_gray_terracotta",
+            "minecraft:gray_terracotta",
+            "minecraft:black_terracotta",
+            "minecraft:brown_terracotta",
+            "minecraft:red_terracotta",
+            "minecraft:orange_terracotta",
+            "minecraft:yellow_terracotta",
+            "minecraft:tuff",
+            "minecraft:calcite",
+            "minecraft:deepslate",
+            "minecraft:basalt",
+            "minecraft:smooth_basalt",
+            "minecraft:blackstone",
+            "minecraft:sandstone",
+            "minecraft:red_sandstone",
+            "minecraft:smooth_sandstone",
+            "minecraft:smooth_red_sandstone"
+          ],
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": 0,
+        "y": 1,
+        "z": 0
+      }
+    ]
+  }
+}

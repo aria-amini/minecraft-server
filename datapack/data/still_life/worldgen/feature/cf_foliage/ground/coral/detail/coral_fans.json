@@ -1,0 +1,700 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:disk",
+      "half_height": 2,
+      "radius": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 4,
+        "min_inclusive": 4
+      },
+      "state_provider": {
+        "type": "minecraft:rule_based",
+        "fallback": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "minecraft:horn_coral_block"
+              },
+              "weight": 0
+            },
+            {
+              "data": {
+                "id": "minecraft:water"
+              },
+              "weight": 5
+            }
+          ]
+        },
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:tube_coral_block",
+              "offset": [
+                1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:tube_coral_wall_fan",
+                    "properties": {
+                      "facing": "west"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:tube_coral_block",
+              "offset": [
+                -1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:tube_coral_wall_fan",
+                    "properties": {
+                      "facing": "east"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:tube_coral_block",
+              "offset": [
+                0,
+                0,
+                1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:tube_coral_wall_fan",
+                    "properties": {
+                      "facing": "north"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:tube_coral_block",
+              "offset": [
+                0,
+                0,
+                -1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:tube_coral_wall_fan",
+                    "properties": {
+                      "facing": "south"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:brain_coral_block",
+              "offset": [
+                1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:brain_coral_wall_fan",
+                    "properties": {
+                      "facing": "west"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:brain_coral_block",
+              "offset": [
+                -1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:brain_coral_wall_fan",
+                    "properties": {
+                      "facing": "east"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:brain_coral_block",
+              "offset": [
+                0,
+                0,
+                1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:brain_coral_wall_fan",
+                    "properties": {
+                      "facing": "north"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:brain_coral_block",
+              "offset": [
+                0,
+                0,
+                -1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:brain_coral_wall_fan",
+                    "properties": {
+                      "facing": "south"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:bubble_coral_block",
+              "offset": [
+                1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:bubble_coral_wall_fan",
+                    "properties": {
+                      "facing": "west"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:bubble_coral_block",
+              "offset": [
+                -1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:bubble_coral_wall_fan",
+                    "properties": {
+                      "facing": "east"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:bubble_coral_block",
+              "offset": [
+                0,
+                0,
+                1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:bubble_coral_wall_fan",
+                    "properties": {
+                      "facing": "north"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:bubble_coral_block",
+              "offset": [
+                0,
+                0,
+                -1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:bubble_coral_wall_fan",
+                    "properties": {
+                      "facing": "south"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:fire_coral_block",
+              "offset": [
+                1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:fire_coral_wall_fan",
+                    "properties": {
+                      "facing": "west"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:fire_coral_block",
+              "offset": [
+                -1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:fire_coral_wall_fan",
+                    "properties": {
+                      "facing": "east"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:fire_coral_block",
+              "offset": [
+                0,
+                0,
+                1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:fire_coral_wall_fan",
+                    "properties": {
+                      "facing": "north"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:fire_coral_block",
+              "offset": [
+                0,
+                0,
+                -1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:fire_coral_wall_fan",
+                    "properties": {
+                      "facing": "south"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:horn_coral_block",
+              "offset": [
+                1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:horn_coral_wall_fan",
+                    "properties": {
+                      "facing": "west"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:horn_coral_block",
+              "offset": [
+                -1,
+                0,
+                0
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:horn_coral_wall_fan",
+                    "properties": {
+                      "facing": "east"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:horn_coral_block",
+              "offset": [
+                0,
+                0,
+                1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:horn_coral_wall_fan",
+                    "properties": {
+                      "facing": "north"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          },
+          {
+            "if_true": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:horn_coral_block",
+              "offset": [
+                0,
+                0,
+                -1
+              ]
+            },
+            "then": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:horn_coral_wall_fan",
+                    "properties": {
+                      "facing": "south"
+                    }
+                  },
+                  "weight": 70
+                },
+                {
+                  "data": {
+                    "id": "minecraft:water"
+                  },
+                  "weight": 100
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "target": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:water"
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 5
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 8,
+          "min": -8,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 10,
+          "min": -10,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 8,
+          "min": -8,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:count",
+        "count": 1
+      },
+      {
+        "type": "minecraft:offset",
+        "x": 0,
+        "y": 2,
+        "z": 0
+      }
+    ]
+  }
+}

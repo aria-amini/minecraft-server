@@ -1,0 +1,19 @@
+{
+  "feature": "still_life:cf_foliage/ceiling/banyan_roots",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 34
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

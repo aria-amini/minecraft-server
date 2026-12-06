@@ -1,0 +1,125 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "type": "minecraft:dual_noise",
+        "seed": 999,
+        "noise": {
+          "base_octave": -6,
+          "octave_count": 6,
+          "normalize": "legacy",
+          "amplitude_modifiers": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.05,
+            0.01
+          ]
+        },
+        "scale": 1,
+        "variety": {
+          "min_inclusive": 1,
+          "max_inclusive": 1
+        },
+        "slow_noise": {
+          "base_octave": -9,
+          "octave_count": 6,
+          "normalize": "legacy",
+          "amplitude_modifiers": [
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        "slow_scale": 1,
+        "states": [
+          {
+            "id": "minecraft:red_tulip"
+          },
+          {
+            "id": "minecraft:orange_tulip"
+          },
+          {
+            "id": "minecraft:red_tulip"
+          },
+          {
+            "id": "minecraft:orange_tulip"
+          },
+          {
+            "id": "minecraft:white_tulip"
+          },
+          {
+            "id": "minecraft:pink_tulip"
+          },
+          {
+            "id": "minecraft:white_tulip"
+          },
+          {
+            "id": "minecraft:pink_tulip"
+          },
+          {
+            "id": "minecraft:red_tulip"
+          }
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 70
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 5,
+          "min": -5,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 3,
+          "min": -3,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 5,
+          "min": -5,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:grass_block",
+                "minecraft:coarse_dirt"
+              ],
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

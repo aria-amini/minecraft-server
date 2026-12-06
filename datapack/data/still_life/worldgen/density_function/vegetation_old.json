@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "add",
+    "left": {
+      "type": "mul",
+      "left": 0.8,
+      "right": {
+        "type": "minecraft:spline",
+        "spline": {
+          "coordinate": {
+            "type": "mul",
+            "left": "lithosphere:continents",
+            "right": -1
+          },
+          "points": [
+            {
+              "location": -2.8,
+              "value": -0.4,
+              "derivative": 2.0
+            },
+            {
+              "location": -2.6,
+              "value": 0.1,
+              "derivative": 2.0
+            },
+            {
+              "location": -2.601,
+              "value": 0.1,
+              "derivative": 0.1
+            },
+            {
+              "location": 0.3,
+              "value": 0.35,
+              "derivative": 0.1
+            }
+          ]
+        }
+      }
+    },
+    "right": {
+      "type": "add",
+      "left": {
+        "type": "mul",
+        "left": 1.6,
+        "right": {
+          "type": "noise",
+          "noise": "lithosphere:humidity",
+          "xz_scale": 0.3,
+          "y_scale": 0
+        }
+      },
+      "right": {
+        "type": "mul",
+        "left": {
+          "type": "noise",
+          "noise": "lithosphere:humidity",
+          "xz_scale": 0.9,
+          "y_scale": 0
+        },
+        "right": 0.5
+      }
+    }
+  }
+}

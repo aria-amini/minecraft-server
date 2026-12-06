@@ -1,0 +1,213 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:block_column",
+      "allowed_placement": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:air"
+      },
+      "direction": "down",
+      "layers": [
+        {
+          "height": {
+            "type": "minecraft:weighted_list",
+            "distribution": [
+              {
+                "data": {
+                  "type": "minecraft:uniform",
+                  "max_inclusive": 1,
+                  "min_inclusive": 0
+                },
+                "weight": 50
+              },
+              {
+                "data": {
+                  "type": "minecraft:uniform",
+                  "max_inclusive": 2,
+                  "min_inclusive": 0
+                },
+                "weight": 10
+              }
+            ]
+          },
+          "provider": {
+            "type": "minecraft:weighted",
+            "entries": [
+              {
+                "data": {
+                  "id": "minecraft:bee_nest",
+                  "properties": {
+                    "facing": "north"
+                  }
+                },
+                "weight": 1
+              },
+              {
+                "data": {
+                  "id": "minecraft:bee_nest",
+                  "properties": {
+                    "facing": "west"
+                  }
+                },
+                "weight": 1
+              },
+              {
+                "data": {
+                  "id": "minecraft:bee_nest",
+                  "properties": {
+                    "facing": "south"
+                  }
+                },
+                "weight": 1
+              },
+              {
+                "data": {
+                  "id": "minecraft:bee_nest",
+                  "properties": {
+                    "facing": "east"
+                  }
+                },
+                "weight": 1
+              }
+            ]
+          }
+        },
+        {
+          "height": {
+            "type": "minecraft:weighted_list",
+            "distribution": [
+              {
+                "data": {
+                  "type": "minecraft:uniform",
+                  "max_inclusive": 1,
+                  "min_inclusive": 0
+                },
+                "weight": 20
+              },
+              {
+                "data": {
+                  "type": "minecraft:uniform",
+                  "max_inclusive": 3,
+                  "min_inclusive": 0
+                },
+                "weight": 10
+              }
+            ]
+          },
+          "provider": {
+            "type": "minecraft:weighted",
+            "entries": [
+              {
+                "data": {
+                  "id": "minecraft:honeycomb_block"
+                },
+                "weight": 10
+              },
+              {
+                "data": {
+                  "id": "minecraft:honeycomb_block"
+                },
+                "weight": 10
+              }
+            ]
+          }
+        }
+      ],
+      "prioritize_tip": false
+    },
+    "placement": [
+      {
+        "type": "minecraft:count",
+        "count": 50
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:trapezoid",
+          "max": 1,
+          "min": -1,
+          "plateau": 0
+        },
+        "y": {
+          "type": "minecraft:trapezoid",
+          "max": 5,
+          "min": -5,
+          "plateau": 0
+        },
+        "z": {
+          "type": "minecraft:trapezoid",
+          "max": 1,
+          "min": -1,
+          "plateau": 0
+        }
+      },
+      {
+        "type": "minecraft:environment_scan",
+        "allowed_search_condition": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:air"
+          ]
+        },
+        "direction_of_search": "up",
+        "max_steps": 12,
+        "target_condition": {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:stripped_mangrove_log",
+            "minecraft:stripped_mangrove_wood",
+            "minecraft:stripped_mangrove_log",
+            "minecraft:stripped_mangrove_wood",
+            "minecraft:stripped_spruce_log",
+            "minecraft:stripped_spruce_wood",
+            "minecraft:stripped_dark_oak_log",
+            "minecraft:stripped_dark_oak_wood",
+            "minecraft:stripped_cherry_log",
+            "minecraft:stripped_cherry_wood",
+            "minecraft:stripped_jungle_log",
+            "minecraft:stripped_jungle_wood",
+            "minecraft:stripped_acacia_log",
+            "minecraft:stripped_acacia_wood",
+            "minecraft:stripped_birch_log",
+            "minecraft:stripped_birch_wood",
+            "minecraft:stripped_pale_oak_log",
+            "minecraft:stripped_pale_oak_wood",
+            "minecraft:stripped_oak_log",
+            "minecraft:stripped_oak_wood",
+            "minecraft:mangrove_log",
+            "minecraft:mangrove_wood",
+            "minecraft:spruce_log",
+            "minecraft:spruce_wood",
+            "minecraft:dark_oak_log",
+            "minecraft:dark_oak_wood",
+            "minecraft:cherry_log",
+            "minecraft:cherry_wood",
+            "minecraft:jungle_log",
+            "minecraft:jungle_wood",
+            "minecraft:acacia_log",
+            "minecraft:acacia_wood",
+            "minecraft:birch_log",
+            "minecraft:birch_wood",
+            "minecraft:pale_oak_log",
+            "minecraft:pale_oak_wood",
+            "minecraft:oak_log",
+            "minecraft:oak_wood"
+          ],
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    ]
+  }
+}
