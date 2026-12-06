@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/iris.properties"
-hash = "c21413617ea7fc297d0ae703c8138ba1a6c8f380dab123df3acf479eb1572471"
+hash = "18e175959d8fbd7174ebf60def1c58bd80758b0030e637ece3a850f03e0c17dc"
 preserve = true
 
 [[files]]
@@ -122,5 +122,10 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "2837f714c1af437478fc9e913bf741dcf1c19496e32a17e37421fde69fdc065d"
+hash = "dfd7c3870ec55ff4d4601e6ef6e88f8d2c1937ecfcb94be09d236a4172fc5d4b"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon.pw.toml"
+hash = "78ce820679c2877b172c0c2ecdf0b89bdef5e4c784e070c0df9773e19ecbdf95"
 metafile = true
