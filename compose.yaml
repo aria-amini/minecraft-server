@@ -15,7 +15,10 @@ services:
       # exactly what is on main (and a new version is a new URL, never a stale cache).
       TYPE: MODRINTH
       MODRINTH_MODPACK: https://github.com/aria-amini/minecraft-server/releases/download/${PACK_TAG:-latest}/clubhouse-discord-minecraft.mrpack
-      MEMORY: 6G # testing VM: ~10 GB free alongside other services
+      # Start at 2 GB and grow to 6 GB; with INIT below MAX, ZGC hands unused
+      # memory back to the shared VM when the server sits idle.
+      INIT_MEMORY: 2G
+      MAX_MEMORY: 6G
       JVM_XX_OPTS: -XX:+UseZGC
       MOTD: Aria's Server
       DIFFICULTY: hard
