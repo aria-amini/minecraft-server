@@ -1,7 +1,8 @@
 name: pack
 
-# Every push to main rebuilds the downloads in the "latest" release.
-# The server and new friends always install from there.
+# Every push to main rebuilds the downloads in the "latest" release, and
+# records them in a release named after pack/pack.toml's version.
+# The server and new friends always install from "latest".
 
 on:
   push:
@@ -11,18 +12,35 @@ on:
 permissions:
   contents: write
 
+# packwiz-installer-bootstrap has had no release since v0.0.3.
+env:
+  BOOTSTRAP_URL: https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
+
 jobs:
   pack:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-go@v7
         with:
-          go-version: stable
-      - run: go install github.com/packwiz/packwiz@latest
+          fetch-depth: 0
+      # Installs the exact tool versions pinned in mise.toml.
+      - uses: jdx/mise-action@v5
 
-      - name: Check pack/index.toml is up to date
-        run: cd pack && packwiz refresh && git diff --exit-code
+      - name: Check pack/ is refreshed
+        run: mise run pack:refresh && git diff --exit-code
+
+      - name: Check the pack version was bumped
+        if: github.event_name == 'pull_request'
+        run: |
+          base=origin/${{ github.base_ref }}
+          if ! git diff --quiet "$base" -- pack/; then
+            old=$(git show "$base:pack/pack.toml" | yq -p toml '.version')
+            new=$(yq -p toml '.version' pack/pack.toml)
+            if [ "$old" = "$new" ]; then
+              echo "::error file=pack/pack.toml::pack/ changed; bump version (still $old)"
+              exit 1
+            fi
+          fi
 
       - name: Build downloads
         run: |
@@ -36,16 +54,25 @@ jobs:
           ]}
           EOF
           mkdir -p dist client/minecraft
-          curl -fsSLo client/minecraft/packwiz-installer-bootstrap.jar \
-            https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
+          curl -fsSLo client/minecraft/packwiz-installer-bootstrap.jar "$BOOTSTRAP_URL"
           (cd client && zip -r ../dist/Arias-Server-prism.zip .)
           (cd pack && packwiz modrinth export --output ../dist/Arias-Server.mrpack)
 
-      - name: Publish to the "latest" release
+      - uses: actions/upload-artifact@v7
+        with:
+          name: downloads
+          path: dist/
+
+      - name: Publish releases
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          tag=v$(yq -p toml '.version' pack/pack.toml)
+          mc=$(yq -p toml '.versions.minecraft' pack/pack.toml)
+          gh release view "$tag" >/dev/null 2>&1 ||
+            gh release create "$tag" --title "$tag (Minecraft $mc)" --generate-notes --latest=false
+          gh release upload "$tag" dist/* --clobber
           gh release view latest >/dev/null 2>&1 ||
             gh release create latest --title Latest --notes "Always the current pack."
           gh release upload latest dist/* --clobber

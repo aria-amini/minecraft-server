@@ -1,6 +1,6 @@
 services:
   minecraft:
-    image: itzg/minecraft-server:java25
+    image: itzg/minecraft-server:2026.11.1-java25
     container_name: minecraft
     restart: unless-stopped
     tty: true
@@ -29,14 +29,14 @@ services:
       - world:/data # Docker volume: faster than a Windows folder
 
   playit:
-    image: ghcr.io/playit-cloud/playit-agent:0.17
+    image: ghcr.io/playit-cloud/playit-agent:2.1.0
     restart: unless-stopped
     network_mode: service:minecraft # tunnel target is 127.0.0.1:25565
     environment:
       SECRET_KEY: ${PLAYIT_SECRET_KEY}
 
   backup:
-    image: itzg/mc-backup
+    image: itzg/mc-backup:2026.12.0
     restart: unless-stopped
     environment:
       RCON_HOST: minecraft

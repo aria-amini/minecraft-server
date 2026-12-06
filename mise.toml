@@ -1,16 +1,28 @@
 [tools]
-go = "latest"
-"go:github.com/packwiz/packwiz" = "latest"
+go = "1.27.4"
+"go:github.com/packwiz/packwiz" = "170b22d785959dda5876b54b7f16e1b807a57fb6"
 
 [tasks."pack:add"]
 description = "Add a Modrinth mod: mise run pack:add <slug>"
 dir = "pack"
 run = "packwiz modrinth add"
 
+[tasks."pack:update"]
+description = "Update every mod to its newest version for pack.toml's Minecraft"
+dir = "pack"
+run = ["packwiz update --all --yes", "mise run pack:refresh"]
+
 [tasks."pack:refresh"]
 description = "Rebuild pack/index.toml after editing pack/"
 dir = "pack"
-run = "packwiz refresh"
+# Shader packs keep a fixed file name (<metafile>.zip) so the shaderPack in
+# config/iris.properties, and each player's shader settings, survive updates.
+run = '''
+for f in shaderpacks/*.pw.toml; do
+  sed -i "s/^filename = .*/filename = \"$(basename "$f" .pw.toml).zip\"/" "$f"
+done
+packwiz refresh
+'''
 
 [tasks."server:update"]
 description = "Pull the repo and restart the server with new mods"
