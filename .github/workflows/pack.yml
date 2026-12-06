@@ -1,0 +1,51 @@
+name: pack
+
+# Every push to main rebuilds the downloads in the "latest" release.
+# The server and new friends always install from there.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+      - run: go install github.com/packwiz/packwiz@latest
+
+      - name: Check pack/index.toml is up to date
+        run: cd pack && packwiz refresh && git diff --exit-code
+
+      - name: Build downloads
+        run: |
+          mc=$(yq -p toml '.versions.minecraft' pack/pack.toml)
+          fabric=$(yq -p toml '.versions.fabric' pack/pack.toml)
+          cat > client/mmc-pack.json <<EOF
+          {"formatVersion": 1, "components": [
+            {"uid": "net.minecraft", "version": "$mc", "important": true},
+            {"uid": "net.fabricmc.intermediary", "version": "$mc"},
+            {"uid": "net.fabricmc.fabric-loader", "version": "$fabric"}
+          ]}
+          EOF
+          mkdir -p dist client/minecraft
+          curl -fsSLo client/minecraft/packwiz-installer-bootstrap.jar \
+            https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar
+          (cd client && zip -r ../dist/Arias-Server-prism.zip .)
+          (cd pack && packwiz modrinth export --output ../dist/Arias-Server.mrpack)
+
+      - name: Publish to the "latest" release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view latest >/dev/null 2>&1 ||
+            gh release create latest --title Latest --notes "Always the current pack."
+          gh release upload latest dist/* --clobber

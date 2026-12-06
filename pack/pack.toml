@@ -1,0 +1,13 @@
+name = "Aria's Server"
+author = "aria-amini"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "9b3d0bd39a7f76be4fbcdac0ea8b42cb907228869e3c290ab4b6576fefdd4332"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.2"

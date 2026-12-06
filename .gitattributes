@@ -1,0 +1,2 @@
+# pack/ is hashed byte-for-byte; Windows line endings would break it.
+* text=auto eol=lf

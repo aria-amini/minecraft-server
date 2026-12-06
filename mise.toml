@@ -1,0 +1,21 @@
+[tools]
+go = "latest"
+"go:github.com/packwiz/packwiz" = "latest"
+
+[tasks."pack:add"]
+description = "Add a Modrinth mod: mise run pack:add <slug>"
+dir = "pack"
+run = "packwiz modrinth add"
+
+[tasks."pack:refresh"]
+description = "Rebuild pack/index.toml after editing pack/"
+dir = "pack"
+run = "packwiz refresh"
+
+[tasks."server:update"]
+description = "Pull the repo and restart the server with new mods"
+run = ["git pull --ff-only", "docker compose up -d --force-recreate"]
+
+[tasks."server:console"]
+description = "Server console (whitelist add <name>, op <name>)"
+run = "docker exec -it minecraft rcon-cli"
