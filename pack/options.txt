@@ -1,3 +1,5 @@
+version:5023
+preferredGraphicsBackend:vulkan
 narrator:0
 onboardAccessibility:false
 skipMultiplayerWarning:true
