@@ -1,0 +1,40 @@
+{
+  "feature": "still_life:cf_foliage/trees/douglas_fir_dead",
+  "placement": [
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+			  "minecraft:air",
+			  "minecraft:water"
+			]
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:grass_block",
+              "minecraft:grass_block",
+              "minecraft:podzol",
+              "minecraft:snow_block",
+              "minecraft:rooted_dirt",
+              "minecraft:dirt",
+              "minecraft:coarse_dirt",
+              "minecraft:packed_mud",
+              "minecraft:mud",
+              "minecraft:powder_snow"
+            ],
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

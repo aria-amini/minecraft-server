@@ -1,0 +1,96 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "feature": {
+	  "feature": {
+		  "type": "minecraft:block_column",
+		  "config": {
+			"allowed_placement": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": [
+			    "minecraft:air",
+			    "minecraft:birch_leaves"
+			  ]
+			},
+			"direction": "down",
+			"layers": [
+			  {
+				"height": {
+				  "type": "minecraft:weighted_list",
+				  "distribution": [
+					{
+					  "data": {
+						"type": "minecraft:uniform",
+						"max_inclusive": 3,
+						"min_inclusive": 0
+					  },
+					  "weight": 2
+					},
+					{
+					  "data": {
+						"type": "minecraft:uniform",
+						"max_inclusive": 6,
+						"min_inclusive": 2
+					  },
+					  "weight": 3
+					}
+				  ]
+				},
+				"provider": {
+				  "type": "minecraft:weighted_state_provider",
+				  "entries": [
+					{
+					  "data": {
+						"Name": "minecraft:mangrove_roots"
+					  },
+					  "weight": 4
+					}
+				  ]
+				}
+			  }
+			],
+			"prioritize_tip": true
+		  }
+	    },
+		"placement": [
+			{
+			  "type": "minecraft:environment_scan",
+			  "allowed_search_condition": {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+				  "minecraft:air",
+				  "minecraft:dirt",
+				  "minecraft:grass_block",
+				  "minecraft:moss_block",
+				  "minecraft:podzol",
+				  "minecraft:mud",
+			      "minecraft:birch_leaves"
+				]
+			  },
+			  "direction_of_search": "up",
+			  "max_steps": 12,
+			  "target_condition": {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:stripped_dark_oak_log",
+					  "minecraft:stripped_dark_oak_wood"
+					],
+					"offset": [
+					  0,
+					  0,
+					  0
+					]
+			  }
+			},
+			{
+			  "type": "minecraft:random_offset",
+			  "xz_spread": 0,
+			  "y_spread": -1
+			}
+		]
+    },
+    "tries": 50,
+    "xz_spread": 3,
+    "y_spread": 5
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 50,
+    "xz_spread": 10,
+    "y_spread": 10,
+    "feature": {
+      "feature": {
+		  "type": "minecraft:disk",
+		  "config": {
+			"half_height": 2,
+			"radius": {
+			  "type": "minecraft:uniform",
+			  "max_inclusive": 4,
+			  "min_inclusive": 2
+			},
+			"state_provider": {
+			  "fallback": {
+				"type": "minecraft:simple_state_provider",
+				  "state": {
+					"Name": "minecraft:packed_mud"
+				  }
+			  },
+			  "rules": [
+				{
+				  "if_true": {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:dirt",
+					  "minecraft:sand",
+					  "minecraft:coarse_dirt"
+					],
+					"offset": [
+					  0,
+					  0,
+					  0
+					]
+				  },
+				  "then": {
+					"type": "minecraft:simple_state_provider",
+					"state": {
+					  "Name": "minecraft:packed_mud"
+					}
+				  }
+				},
+				{
+				  "if_true": {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:gravel",
+					  "minecraft:mud"
+					],
+					"offset": [
+					  0,
+					  0,
+					  0
+					]
+				  },
+				  "then": {
+					"type": "minecraft:dual_noise_provider",
+					"seed": 1,
+					"noise": {
+					  "firstOctave": -1,
+					  "amplitudes": [
+						0.2,
+						0.5,
+						0.75,
+						0.5
+					  ]
+					},
+					"scale": 1,
+					"variety": {
+					  "min_inclusive": 1,
+					  "max_inclusive": 1.75
+					},
+					"slow_noise": {
+					  "firstOctave": -3,
+					  "amplitudes": [
+						0.6,
+						1.0,
+						0.0,
+						1.25,
+						1.0
+					  ]
+					},
+					"slow_scale": 1,
+					"states": [
+					  {
+						"Name": "minecraft:cobblestone"
+					  },
+					  {
+						"Name": "minecraft:mossy_cobblestone"
+					  }
+					]
+				  }
+				}
+			  ]
+			},
+			"target": {
+			  "type": "minecraft:matching_blocks",
+			  "blocks": [
+				"minecraft:coarse_dirt",
+				"minecraft:dirt",
+				"minecraft:gravel",
+				"minecraft:mud",
+				"minecraft:light_gray_concrete",
+				"minecraft:sand"
+			  ]
+			}
+		  }
+		},
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:any_of",
+            "predicates": [
+			  {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+				  "minecraft:water",
+				  "minecraft:air"
+				],
+				"offset": [
+				  0,
+				  -4,
+				  3
+				]
+			  },
+			  {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+				  "minecraft:water",
+				  "minecraft:air"
+				],
+				"offset": [
+				  0,
+				  -4,
+				  -3
+				]
+			  },
+			  {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+				  "minecraft:water",
+				  "minecraft:air"
+				],
+				"offset": [
+				  3,
+				  -4,
+				  0
+				]
+			  },
+			  {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+				  "minecraft:water",
+				  "minecraft:air"
+				],
+				"offset": [
+				  -3,
+				  -4,
+				  0
+				]
+			  },
+			  {
+				"type": "minecraft:all_of",
+				"predicates": [
+				  {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:water",
+					  "minecraft:air"
+					],
+					"offset": [
+					  0,
+					  2,
+					  0
+					]
+				  },
+				  {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:dirt",
+					  "minecraft:sand",
+					  "minecraft:coarse_dirt",
+					  "minecraft:grass_block",
+					  "minecraft:snow_block",
+					  "minecraft:mud",
+					  "minecraft:gravel",
+				      "minecraft:cobblestone",
+				      "minecraft:mossy_cobblestone",
+					  "minecraft:packed_mud"
+					],
+					"offset": [
+					  2,
+					  4,
+					  0
+					]
+				  }
+				]
+			  },
+			  {
+				"type": "minecraft:all_of",
+				"predicates": [
+				  {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:water",
+					  "minecraft:air"
+					],
+					"offset": [
+					  0,
+					  2,
+					  0
+					]
+				  },
+				  {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:dirt",
+					  "minecraft:sand",
+					  "minecraft:coarse_dirt",
+					  "minecraft:grass_block",
+					  "minecraft:snow_block",
+					  "minecraft:mud",
+					  "minecraft:gravel",
+				      "minecraft:cobblestone",
+				      "minecraft:mossy_cobblestone",
+					  "minecraft:packed_mud"
+					],
+					"offset": [
+					  -2,
+					  4,
+					  0
+					]
+				  }
+				]
+			  },
+			  {
+				"type": "minecraft:all_of",
+				"predicates": [
+				  {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:water",
+					  "minecraft:air"
+					],
+					"offset": [
+					  0,
+					  2,
+					  0
+					]
+				  },
+				  {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:dirt",
+					  "minecraft:sand",
+					  "minecraft:coarse_dirt",
+					  "minecraft:grass_block",
+					  "minecraft:snow_block",
+					  "minecraft:mud",
+					  "minecraft:gravel",
+				      "minecraft:cobblestone",
+				      "minecraft:mossy_cobblestone",
+					  "minecraft:packed_mud"
+					],
+					"offset": [
+					  0,
+					  4,
+					  2
+					]
+				  }
+				]
+			  },
+			  {
+				"type": "minecraft:all_of",
+				"predicates": [
+				  {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:water",
+					  "minecraft:air"
+					],
+					"offset": [
+					  0,
+					  2,
+					  0
+					]
+				  },
+				  {
+					"type": "minecraft:matching_blocks",
+					"blocks": [
+					  "minecraft:dirt",
+					  "minecraft:sand",
+					  "minecraft:coarse_dirt",
+					  "minecraft:grass_block",
+					  "minecraft:snow_block",
+					  "minecraft:mud",
+					  "minecraft:gravel",
+				      "minecraft:cobblestone",
+				      "minecraft:mossy_cobblestone",
+					  "minecraft:packed_mud"
+					],
+					"offset": [
+					  0,
+					  4,
+					  -2
+					]
+				  }
+				]
+			  }
+			]
+          }
+        }
+      ]
+    }
+  }
+}
