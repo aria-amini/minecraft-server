@@ -126,6 +126,11 @@ hash = "975c714c538f87ed522b887453c48c855e3f2a84b292dfbd2f13637ead6982a4"
 metafile = true
 
 [[files]]
+file = "options.txt"
+hash = "886d1c1ee7355e6c31d7484504ce1167816c63ca6e4079c4145c1f476d62878c"
+preserve = true
+
+[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "dfd7c3870ec55ff4d4601e6ef6e88f8d2c1937ecfcb94be09d236a4172fc5d4b"
 metafile = true
