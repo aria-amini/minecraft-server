@@ -3,3 +3,5 @@ preferredGraphicsBackend:vulkan
 narrator:0
 onboardAccessibility:false
 skipMultiplayerWarning:true
+renderDistance:10
+simulationDistance:6
