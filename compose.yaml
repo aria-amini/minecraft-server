@@ -7,6 +7,7 @@ services:
     stdin_open: true
     ports:
       - "127.0.0.1:25565:25565" # join from this PC only; friends use playit
+      - "127.0.0.1:8100:8100" # BlueMap web map; shared privately with `tailscale serve`
     environment:
       EULA: "TRUE"
       # Versions and server-side mods come from the pack (built by CI).
