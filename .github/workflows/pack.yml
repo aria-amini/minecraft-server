@@ -42,6 +42,16 @@ jobs:
             fi
           fi
 
+      # On a PR, the Prism zip installs from the PR branch instead of main,
+      # so testing it is the same as what friends get after merge.
+      - name: Point the Prism zip at the PR branch
+        if: github.event_name == 'pull_request'
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          sed -i "s|/main/pack/pack.toml|/$HEAD_REF/pack/pack.toml|; s|^name=.*|name=Aria's Server (test: $HEAD_REF)|" client/instance.cfg
+          grep -E '^(name|PreLaunchCommand)=' client/instance.cfg
+
       - name: Build downloads
         run: |
           mc=$(yq -p toml '.versions.minecraft' pack/pack.toml)
