@@ -279,6 +279,15 @@ def feature(o):
 
 
 def decorator(d):
+    if short(d.get("type", "")) == "alter_ground":
+        # 1.21.8 AlterGroundDecorator only replaced a block when
+        # Feature.isGrassOrDirt (the #minecraft:dirt tag) matched it. 26.3
+        # replaces wherever the provider yields a state, and vanilla moves the
+        # check into the provider (podzol_beneath_tree), so a plain provider
+        # paints rings of soil in the air 2 blocks above the trunk base.
+        d = {**d, "provider": {"type": MC + "rule_based", "rules": [
+            {"if_true": {"type": MC + "matching_block_tag", "tag": MC + "dirt"}, "then": d["provider"]},
+        ]}}
     return d
 
 
