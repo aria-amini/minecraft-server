@@ -43,7 +43,8 @@ test them in Prism before merging. Merging publishes `latest`, which friends
 and the server install from, plus a `v<version>` release for the record.
 To roll back, revert the merge.
 
-Backups: `backups/`, every 6 h, kept 7 days.
+Backups: `backups/`, every 6 h while people play, kept 7 days. They skip the
+BlueMap tiles and Distant Horizons LODs, which rebuild themselves.
 
 Web map: BlueMap serves a 3D map on port 8100 inside the server container. A
 second playit tunnel (TCP, local 127.0.0.1:8100) makes it public; the agent

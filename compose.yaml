@@ -52,6 +52,12 @@ services:
       RCON_PASSWORD: ${RCON_PASSWORD}
       BACKUP_INTERVAL: 6h
       PRUNE_BACKUPS_DAYS: 7
+      # Skip a backup when nobody has played since the last one.
+      PAUSE_IF_NO_PLAYERS: "TRUE"
+      # Leave out the caches that rebuild themselves: BlueMap's rendered tiles
+      # and Distant Horizons' LOD databases. They were 80% of each backup, and
+      # 28 backups a week of them would fill the VM's disk.
+      EXCLUDES: "*.jar,cache,logs,*.tmp,bluemap/web/maps,DistantHorizons.sqlite*"
     volumes:
       - world:/data:ro
       - ./backups:/backups
