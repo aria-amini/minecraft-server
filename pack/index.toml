@@ -75,6 +75,11 @@ hash = "e97a1cf066b58748c2a4266b97fd3d8a71a2e01a9ea672d31dbdcbb2595ce395"
 metafile = true
 
 [[files]]
+file = "mods/hts-treechop-recontinued.pw.toml"
+hash = "9e150aaddd8b026966a543eddd05d53f9438fb16bfee7dd62bab1f3de6591805"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
 metafile = true
