@@ -95,8 +95,8 @@
             "type": "minecraft:offset",
             "x": {
               "type": "minecraft:uniform",
-              "max_inclusive": 10,
-              "min_inclusive": -10
+              "max_inclusive": 6,
+              "min_inclusive": -6
             },
             "y": {
               "type": "minecraft:trapezoid",
@@ -106,22 +106,22 @@
             },
             "z": {
               "type": "minecraft:uniform",
-              "max_inclusive": 10,
-              "min_inclusive": -10
+              "max_inclusive": 6,
+              "min_inclusive": -6
             }
           },
           {
             "type": "minecraft:offset",
             "x": {
               "type": "minecraft:uniform",
-              "max_inclusive": 10,
-              "min_inclusive": -10
+              "max_inclusive": 6,
+              "min_inclusive": -6
             },
             "y": 0,
             "z": {
               "type": "minecraft:uniform",
-              "max_inclusive": 10,
-              "min_inclusive": -10
+              "max_inclusive": 6,
+              "min_inclusive": -6
             }
           }
         ]

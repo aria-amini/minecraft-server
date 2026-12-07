@@ -256,8 +256,8 @@
         "type": "minecraft:offset",
         "x": {
           "type": "minecraft:trapezoid",
-          "max": 10,
-          "min": -10,
+          "max": 9,
+          "min": -9,
           "plateau": 0
         },
         "y": {
@@ -268,8 +268,8 @@
         },
         "z": {
           "type": "minecraft:trapezoid",
-          "max": 10,
-          "min": -10,
+          "max": 9,
+          "min": -9,
           "plateau": 0
         }
       },
