@@ -31,8 +31,6 @@ services:
       ONLINE_MODE: "TRUE"
       ENABLE_WHITELIST: "TRUE"
       ENFORCE_WHITELIST: "TRUE"
-      WHITELIST: ${WHITELIST}
-      OPS: ${OPS}
       RCON_PASSWORD: ${RCON_PASSWORD}
     volumes:
       - world:/data # Docker volume: faster than a Windows folder

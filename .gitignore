@@ -1,2 +1,4 @@
 .env
+.env.new
+.rcon-password
 backups/
