@@ -141,7 +141,7 @@ metafile = true
 
 [[files]]
 file = "mods/still-life-26.3-port.jar"
-hash = "472abaedd6c5570855843c493bed999527d47a0753afc3394b12b23107ad52b7"
+hash = "0c57d61013fd9e85c7d58a5ede0f4f7900d1e2ebefa57874c8ee28c718733d1a"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
