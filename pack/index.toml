@@ -66,12 +66,7 @@ metafile = true
 
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
-hash = "677e9275e617e51c121481757f0d3a001027e65df35c436dbc0886d6568047a7"
-metafile = true
-
-[[files]]
-file = "mods/genesis-world-previewer-pregenerator.pw.toml"
-hash = "e97a1cf066b58748c2a4266b97fd3d8a71a2e01a9ea672d31dbdcbb2595ce395"
+hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
 metafile = true
 
 [[files]]
