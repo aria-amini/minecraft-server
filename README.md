@@ -25,11 +25,15 @@ Using the Modrinth App? Import the
 
 ## Operate
 
-Setup: Docker Desktop, `mise install`, playit tunnel to `127.0.0.1:25565`,
-`.env` from `.env.example`.
+Setup: Docker, `mise install`, playit tunnel to `127.0.0.1:25565`. Secrets
+live in OpenBao at `secret/minecraft/production` (see `.env.schema`); give the
+machine a token with `mise run dev-token minecraft` in
+[aria-amini/infra](https://github.com/aria-amini/infra). `server:env` saves
+them to `.env`, so the server still starts if OpenBao is down or the token
+lapses.
 
 ```sh
-docker compose up -d             # start
+mise run server:up               # start
 mise run pack:add <slug>         # add mod; set side in its .pw.toml
 mise run pack:update             # update unpinned mods (packwiz pin <mod> holds one)
 mise run pack:refresh            # after any pack/ edit
