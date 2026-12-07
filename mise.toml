@@ -40,7 +40,8 @@ umask 077
 # RCON only runs inside the Docker network, so each machine makes its own
 # password once. It must stay fixed: the backup container reads it only when it starts.
 [ -s .rcon-password ] || openssl rand -hex 16 > .rcon-password
-if varlock load --format env --compact > .env.new; then
+# --path: read only the schema, not the .env this task writes.
+if varlock load --path .env.schema --format env --compact > .env.new; then
   echo "RCON_PASSWORD=$(cat .rcon-password)" >> .env.new
   mv .env.new .env
 elif [ -f .env ]; then
