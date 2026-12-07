@@ -12,19 +12,30 @@
               {
                 "type": "minecraft:alter_ground",
                 "provider": {
-                  "type": "minecraft:weighted",
-                  "entries": [
+                  "type": "minecraft:rule_based",
+                  "rules": [
                     {
-                      "data": {
-                        "id": "minecraft:rooted_dirt"
+                      "if_true": {
+                        "type": "minecraft:matching_block_tag",
+                        "tag": "minecraft:dirt"
                       },
-                      "weight": 2
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:grass_block"
-                      },
-                      "weight": 10
+                      "then": {
+                        "type": "minecraft:weighted",
+                        "entries": [
+                          {
+                            "data": {
+                              "id": "minecraft:rooted_dirt"
+                            },
+                            "weight": 2
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:grass_block"
+                            },
+                            "weight": 10
+                          }
+                        ]
+                      }
                     }
                   ]
                 }
@@ -152,19 +163,30 @@
               {
                 "type": "minecraft:alter_ground",
                 "provider": {
-                  "type": "minecraft:weighted",
-                  "entries": [
+                  "type": "minecraft:rule_based",
+                  "rules": [
                     {
-                      "data": {
-                        "id": "minecraft:rooted_dirt"
+                      "if_true": {
+                        "type": "minecraft:matching_block_tag",
+                        "tag": "minecraft:dirt"
                       },
-                      "weight": 2
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:grass_block"
-                      },
-                      "weight": 10
+                      "then": {
+                        "type": "minecraft:weighted",
+                        "entries": [
+                          {
+                            "data": {
+                              "id": "minecraft:rooted_dirt"
+                            },
+                            "weight": 2
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:grass_block"
+                            },
+                            "weight": 10
+                          }
+                        ]
+                      }
                     }
                   ]
                 }

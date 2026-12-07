@@ -102,25 +102,36 @@
               {
                 "type": "minecraft:alter_ground",
                 "provider": {
-                  "type": "minecraft:weighted",
-                  "entries": [
+                  "type": "minecraft:rule_based",
+                  "rules": [
                     {
-                      "data": {
-                        "id": "minecraft:podzol"
+                      "if_true": {
+                        "type": "minecraft:matching_block_tag",
+                        "tag": "minecraft:dirt"
                       },
-                      "weight": 5
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:coarse_dirt"
-                      },
-                      "weight": 2
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:grass_block"
-                      },
-                      "weight": 4
+                      "then": {
+                        "type": "minecraft:weighted",
+                        "entries": [
+                          {
+                            "data": {
+                              "id": "minecraft:podzol"
+                            },
+                            "weight": 5
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:coarse_dirt"
+                            },
+                            "weight": 2
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:grass_block"
+                            },
+                            "weight": 4
+                          }
+                        ]
+                      }
                     }
                   ]
                 }
@@ -342,25 +353,36 @@
               {
                 "type": "minecraft:alter_ground",
                 "provider": {
-                  "type": "minecraft:weighted",
-                  "entries": [
+                  "type": "minecraft:rule_based",
+                  "rules": [
                     {
-                      "data": {
-                        "id": "minecraft:podzol"
+                      "if_true": {
+                        "type": "minecraft:matching_block_tag",
+                        "tag": "minecraft:dirt"
                       },
-                      "weight": 5
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:coarse_dirt"
-                      },
-                      "weight": 2
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:grass_block"
-                      },
-                      "weight": 4
+                      "then": {
+                        "type": "minecraft:weighted",
+                        "entries": [
+                          {
+                            "data": {
+                              "id": "minecraft:podzol"
+                            },
+                            "weight": 5
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:coarse_dirt"
+                            },
+                            "weight": 2
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:grass_block"
+                            },
+                            "weight": 4
+                          }
+                        ]
+                      }
                     }
                   ]
                 }
@@ -582,25 +604,36 @@
               {
                 "type": "minecraft:alter_ground",
                 "provider": {
-                  "type": "minecraft:weighted",
-                  "entries": [
+                  "type": "minecraft:rule_based",
+                  "rules": [
                     {
-                      "data": {
-                        "id": "minecraft:podzol"
+                      "if_true": {
+                        "type": "minecraft:matching_block_tag",
+                        "tag": "minecraft:dirt"
                       },
-                      "weight": 5
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:coarse_dirt"
-                      },
-                      "weight": 2
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:grass_block"
-                      },
-                      "weight": 4
+                      "then": {
+                        "type": "minecraft:weighted",
+                        "entries": [
+                          {
+                            "data": {
+                              "id": "minecraft:podzol"
+                            },
+                            "weight": 5
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:coarse_dirt"
+                            },
+                            "weight": 2
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:grass_block"
+                            },
+                            "weight": 4
+                          }
+                        ]
+                      }
                     }
                   ]
                 }
@@ -822,25 +855,36 @@
               {
                 "type": "minecraft:alter_ground",
                 "provider": {
-                  "type": "minecraft:weighted",
-                  "entries": [
+                  "type": "minecraft:rule_based",
+                  "rules": [
                     {
-                      "data": {
-                        "id": "minecraft:podzol"
+                      "if_true": {
+                        "type": "minecraft:matching_block_tag",
+                        "tag": "minecraft:dirt"
                       },
-                      "weight": 5
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:coarse_dirt"
-                      },
-                      "weight": 2
-                    },
-                    {
-                      "data": {
-                        "id": "minecraft:grass_block"
-                      },
-                      "weight": 4
+                      "then": {
+                        "type": "minecraft:weighted",
+                        "entries": [
+                          {
+                            "data": {
+                              "id": "minecraft:podzol"
+                            },
+                            "weight": 5
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:coarse_dirt"
+                            },
+                            "weight": 2
+                          },
+                          {
+                            "data": {
+                              "id": "minecraft:grass_block"
+                            },
+                            "weight": 4
+                          }
+                        ]
+                      }
                     }
                   ]
                 }
