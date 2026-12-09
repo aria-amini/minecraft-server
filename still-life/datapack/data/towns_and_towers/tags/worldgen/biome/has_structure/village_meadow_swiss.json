@@ -3,6 +3,14 @@
   "values": [
     "minecraft:meadow",
     {
+      "id": "still_life:montane_meadows",
+      "required": false
+    },
+    {
+      "id": "still_life:blooming_montane_meadows",
+      "required": false
+    },
+    {
       "id": "still_life:alpine_plains",
       "required": false
     },

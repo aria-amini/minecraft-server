@@ -3,6 +3,50 @@
   "values": [
     "minecraft:sunflower_plains",
     {
+      "id": "still_life:prairie",
+      "required": false
+    },
+    {
+      "id": "still_life:prairie_lowlands",
+      "required": false
+    },
+    {
+      "id": "still_life:lush_prairie",
+      "required": false
+    },
+    {
+      "id": "still_life:marl_prairie",
+      "required": false
+    },
+    {
+      "id": "still_life:semiarid_prairie",
+      "required": false
+    },
+    {
+      "id": "still_life:wooded_prairie",
+      "required": false
+    },
+    {
+      "id": "still_life:cold_steppe",
+      "required": false
+    },
+    {
+      "id": "still_life:dry_cold_steppe",
+      "required": false
+    },
+    {
+      "id": "still_life:shrub_steppe",
+      "required": false
+    },
+    {
+      "id": "still_life:warm_temperate_clearings",
+      "required": false
+    },
+    {
+      "id": "still_life:mixed_wood_plains",
+      "required": false
+    },
+    {
       "id": "still_life:mixed_forest_steppe",
       "required": false
     },

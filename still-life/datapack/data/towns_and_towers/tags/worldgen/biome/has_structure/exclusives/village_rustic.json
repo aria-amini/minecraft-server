@@ -6,6 +6,34 @@
       "required": false
     },
     {
+      "id": "still_life:evergreen_taiga",
+      "required": false
+    },
+    {
+      "id": "still_life:aspen_taiga",
+      "required": false
+    },
+    {
+      "id": "still_life:boreal_fields",
+      "required": false
+    },
+    {
+      "id": "still_life:wooded_boreal_fields",
+      "required": false
+    },
+    {
+      "id": "still_life:coniferous_woodlands",
+      "required": false
+    },
+    {
+      "id": "still_life:pinelands",
+      "required": false
+    },
+    {
+      "id": "still_life:taiga_shield",
+      "required": false
+    },
+    {
       "id": "byg:autumnal_taiga",
       "required": false
     },

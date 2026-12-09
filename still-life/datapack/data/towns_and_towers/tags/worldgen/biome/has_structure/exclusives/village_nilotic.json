@@ -6,6 +6,42 @@
       "required": false
     },
     {
+      "id": "still_life:arid_desert",
+      "required": false
+    },
+    {
+      "id": "still_life:semiarid_desert",
+      "required": false
+    },
+    {
+      "id": "still_life:wooded_semiarid_desert",
+      "required": false
+    },
+    {
+      "id": "still_life:xeric_shrubland",
+      "required": false
+    },
+    {
+      "id": "still_life:cold_desert",
+      "required": false
+    },
+    {
+      "id": "still_life:cold_semi_desert",
+      "required": false
+    },
+    {
+      "id": "still_life:blooming_desert",
+      "required": false
+    },
+    {
+      "id": "still_life:yucca_scrubland",
+      "required": false
+    },
+    {
+      "id": "still_life:painted_xeric_shrubland",
+      "required": false
+    },
+    {
       "id": "wythers:flooded_jungle",
       "required": false
     },

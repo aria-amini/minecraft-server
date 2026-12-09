@@ -3,6 +3,30 @@
   "values": [
     "minecraft:snowy_taiga",
     {
+      "id": "still_life:snowy_taiga",
+      "required": false
+    },
+    {
+      "id": "still_life:snowy_tundra",
+      "required": false
+    },
+    {
+      "id": "still_life:frozen_tundra",
+      "required": false
+    },
+    {
+      "id": "still_life:snowy_taiga_clearings",
+      "required": false
+    },
+    {
+      "id": "still_life:frozen_taiga_clearings",
+      "required": false
+    },
+    {
+      "id": "still_life:wooded_tundra",
+      "required": false
+    },
+    {
       "id": "terralith:forested_highlands",
       "required": false
     },
