@@ -6,8 +6,8 @@ services:
     tty: true
     stdin_open: true
     ports:
-      - "127.0.0.1:25565:25565" # join from this PC only; friends use playit
-      - "127.0.0.1:8100:8100" # BlueMap web map; shared privately with `tailscale serve`
+      - "127.0.0.1:25565:25565" # this PC and the playit agent; friends use playit
+      - "127.0.0.1:8100:8100" # BlueMap web map; playit and `tailscale serve`
     environment:
       EULA: "TRUE"
       # Versions and server-side mods come from the pack (built by CI).
@@ -39,7 +39,10 @@ services:
   playit:
     image: ghcr.io/playit-cloud/playit-agent:2.1.0
     restart: unless-stopped
-    network_mode: service:minecraft # tunnel target is 127.0.0.1:25565
+    # The host network reaches the server's ports published on 127.0.0.1
+    # (25565, 8100). Sharing the server's network instead stranded the agent
+    # on a dead network whenever the server container restarted without it.
+    network_mode: host
     environment:
       SECRET_KEY: ${PLAYIT_SECRET_KEY}
 
