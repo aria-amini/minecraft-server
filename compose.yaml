@@ -8,6 +8,12 @@ services:
     ports:
       - "127.0.0.1:25565:25565" # join from this PC only; friends use playit
       - "127.0.0.1:8100:8100" # BlueMap web map; shared privately with `tailscale serve`
+    networks:
+      default: {} # the backup container reaches RCON here
+      tunnel:
+        # playit's tunnels point at this fixed address (25565 and 8100), which
+        # stays the same when the server container restarts or is recreated.
+        ipv4_address: 172.30.0.10
     environment:
       EULA: "TRUE"
       # Versions and server-side mods come from the pack (built by CI).
@@ -39,7 +45,9 @@ services:
   playit:
     image: ghcr.io/playit-cloud/playit-agent:2.1.0
     restart: unless-stopped
-    network_mode: service:minecraft # tunnel target is 127.0.0.1:25565
+    # Its own network with the server only. Sharing the server's network
+    # stranded the agent on a dead one whenever the server restarted alone.
+    networks: [tunnel]
     environment:
       SECRET_KEY: ${PLAYIT_SECRET_KEY}
 
@@ -69,6 +77,12 @@ services:
     volumes:
       - world:/data:ro
       - ./backups:/backups
+
+networks:
+  tunnel:
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
 
 volumes:
   world:
