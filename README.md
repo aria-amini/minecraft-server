@@ -25,7 +25,7 @@ Using the Modrinth App? Import the
 
 ## Operate
 
-Setup: Docker, `mise install`, playit tunnel to `127.0.0.1:25565`. Secrets
+Setup: Docker, `mise install`, playit tunnel to `172.30.0.10:25565`. Secrets
 live in OpenBao at `secret/minecraft/production` (see `.env.schema`); give the
 machine a token with `mise run dev-token minecraft` in
 [aria-amini/infra](https://github.com/aria-amini/infra). `server:env` saves
@@ -56,6 +56,7 @@ it no backup can be restored. `docker compose exec backup restic snapshots`
 lists them.
 
 Web map: BlueMap serves a 3D map on port 8100 inside the server container. A
-second playit tunnel (TCP, local 127.0.0.1:8100) makes it public; the agent
-shares the server's network, so no port needs publishing. Pre-generate with
+second playit tunnel (TCP, local 172.30.0.10:8100) makes it public. The agent
+and the server share a small `tunnel` network where the server has a fixed
+address, so the tunnels survive server restarts and reach nothing else. Pre-generate with
 `chunky` (in `server:console`) to map land nobody has explored yet.
