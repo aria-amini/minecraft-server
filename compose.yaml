@@ -15,10 +15,11 @@ services:
       # exactly what is on main (and a new version is a new URL, never a stale cache).
       TYPE: MODRINTH
       MODRINTH_MODPACK: https://github.com/aria-amini/minecraft-server/releases/download/${PACK_TAG:-latest}/clubhouse-discord-minecraft.mrpack
-      # Start at 2 GB and grow to 6 GB; with INIT below MAX, ZGC hands unused
-      # memory back to the shared VM when the server sits idle.
-      INIT_MEMORY: 2G
-      MAX_MEMORY: 6G
+      # Start at 4 GB and grow to 16 GB, room for Chunky pregeneration and
+      # Distant Horizons. With INIT below MAX, ZGC hands unused memory back to
+      # the host when the server sits idle. A bigger heap would not run faster.
+      INIT_MEMORY: 4G
+      MAX_MEMORY: 16G
       JVM_XX_OPTS: -XX:+UseZGC
       MOTD: Aria's Server
       # Server-list icon, from this repo (64x64 crop of the dark tower at night).
@@ -45,16 +46,25 @@ services:
   backup:
     image: itzg/mc-backup:2026.12.0
     restart: unless-stopped
+    # restic files snapshots under the hostname; a fixed one keeps pruning
+    # working across container restarts.
+    hostname: minecraft-backup
     environment:
       RCON_HOST: minecraft
       RCON_PASSWORD: ${RCON_PASSWORD}
       BACKUP_INTERVAL: 6h
-      PRUNE_BACKUPS_DAYS: 7
       # Skip a backup when nobody has played since the last one.
       PAUSE_IF_NO_PLAYERS: "TRUE"
+      # restic stores only the chunks that changed since the last snapshot, so
+      # a pregenerated world costs about one full copy, not one per backup.
+      BACKUP_METHOD: restic
+      RESTIC_REPOSITORY: /backups/restic
+      RESTIC_PASSWORD: ${RESTIC_PASSWORD}
+      # Every backup from the last 2 days, then one a day for a week and one
+      # a week for a month.
+      PRUNE_RESTIC_RETENTION: --keep-within 2d --keep-daily 7 --keep-weekly 4
       # Leave out the caches that rebuild themselves: BlueMap's rendered tiles
-      # and Distant Horizons' LOD databases. They were 80% of each backup, and
-      # 28 backups a week of them would fill the VM's disk.
+      # and Distant Horizons' LOD databases. They were 80% of each backup.
       EXCLUDES: "*.jar,cache,logs,*.tmp,bluemap/web/maps,DistantHorizons.sqlite*"
     volumes:
       - world:/data:ro
