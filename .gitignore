@@ -1,4 +1,5 @@
 .env
 .env.new
 .rcon-password
+.restic-password
 backups/
