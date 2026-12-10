@@ -6,6 +6,14 @@
       "required": false
     },
     {
+      "id": "still_life:aspen_parkland",
+      "required": false
+    },
+    {
+      "id": "still_life:aspen_prairie",
+      "required": false
+    },
+    {
       "id": "biomesoplenty:highland",
       "required": false
     },

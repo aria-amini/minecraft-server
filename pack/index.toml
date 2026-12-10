@@ -40,6 +40,11 @@ hash = "edacd02397d1f2d1ab9a69e7acd366df5a74b15d8166373d7ad9a2437cdd18be"
 metafile = true
 
 [[files]]
+file = "mods/cristel-lib.pw.toml"
+hash = "1a25bc399bd02242460f744899deb7096e82641397e6262003dfb370907b87cc"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "4a3599f3ec6e6761752650e46a54ec6325ddbd5d3cd0202d94a1682e74a9cb2f"
 metafile = true
@@ -141,11 +146,16 @@ metafile = true
 
 [[files]]
 file = "mods/still-life-26.3-port.jar"
-hash = "0c57d61013fd9e85c7d58a5ede0f4f7900d1e2ebefa57874c8ee28c718733d1a"
+hash = "bd919483ace1722a5f94aa1c5f610ef8b3b12fa4ead5156641b23f54b47a3755"
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "e1b2e809498088f7921d7d92a730ece3c10073fbd0d439d1818d4d9aec4c864a"
+metafile = true
+
+[[files]]
+file = "mods/towns-and-towers.pw.toml"
+hash = "4739e5514baefeb2906b0b6cea8b80c8d0ec6f81b3e4e1a1597285c0a5534cae"
 metafile = true
 
 [[files]]
